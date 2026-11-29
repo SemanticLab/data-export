@@ -1,14 +1,24 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q30544",
-    "rdfs:label": "American Academy of Rome",
+    "@id": "semlab:Q31418",
+    "rdfs:label": "School of Fine Arts Rome",
     "@type": [
+      "School",
       "Institution"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn244805",
+        "@id": "_:bn307637",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20618",
+          "rdfs:label": "school",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn307638",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q1804",
@@ -19,7 +29,62 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn244806",
+        "@id": "_:bn307639",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q338481"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn307640",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28971",
+          "rdfs:label": "Rome (Italy)",
+          "@type": "City"
+        }
+      },
+      {
+        "@id": "_:bn307641",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q25745",
+          "rdfs:label": "Italy",
+          "@type": "Country"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q30544",
+    "rdfs:label": "American Academy of Rome",
+    "@type": [
+      "Institution"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn307642",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q1804",
+          "rdfs:label": "institution",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn307643",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -35,7 +100,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn244807",
+        "@id": "_:bn307644",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28971",
@@ -54,71 +119,6 @@
             "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40259/0.txt"
           }
         ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q31418",
-    "rdfs:label": "School of Fine Arts Rome",
-    "@type": [
-      "School",
-      "Institution"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn244808",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20618",
-          "rdfs:label": "school",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn244809",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q1804",
-          "rdfs:label": "institution",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn244810",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q338481"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn244811",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28971",
-          "rdfs:label": "Rome (Italy)",
-          "@type": "City"
-        }
-      },
-      {
-        "@id": "_:bn244812",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q25745",
-          "rdfs:label": "Italy",
-          "@type": "Country"
-        }
       }
     ]
   }

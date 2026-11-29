@@ -1,6 +1,45 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q19425",
+    "rdfs:label": "Manhattan East",
+    "partOfProject": [
+      {
+        "@id": "_:bn221265",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn221266",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "@type": [
+      "Newspaper"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn221267",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28950",
+          "rdfs:label": "newspaper",
+          "@type": "Class"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q24043",
     "rdfs:label": "Techne",
     "@type": [
@@ -9,7 +48,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn189689",
+        "@id": "_:bn221268",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19079",
@@ -25,7 +64,7 @@
         ]
       },
       {
-        "@id": "_:bn189690",
+        "@id": "_:bn221269",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28950",
@@ -43,7 +82,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn189691",
+        "@id": "_:bn221270",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -54,7 +93,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn189692",
+        "@id": "_:bn221271",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19263",
@@ -129,7 +168,7 @@
     ],
     "mentions": [
       {
-        "@id": "_:bn189693",
+        "@id": "_:bn221272",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19298",
@@ -145,7 +184,7 @@
         ]
       },
       {
-        "@id": "_:bn189694",
+        "@id": "_:bn221273",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19215",
@@ -161,7 +200,7 @@
         ]
       },
       {
-        "@id": "_:bn189695",
+        "@id": "_:bn221274",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q43875",
@@ -182,7 +221,7 @@
         ]
       },
       {
-        "@id": "_:bn189696",
+        "@id": "_:bn221275",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27880",
@@ -198,7 +237,7 @@
         ]
       },
       {
-        "@id": "_:bn189697",
+        "@id": "_:bn221276",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q26356",
@@ -214,7 +253,7 @@
         ]
       },
       {
-        "@id": "_:bn189698",
+        "@id": "_:bn221277",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19199",
@@ -230,7 +269,7 @@
         ]
       },
       {
-        "@id": "_:bn189699",
+        "@id": "_:bn221278",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30938",
@@ -246,7 +285,7 @@
         ]
       },
       {
-        "@id": "_:bn189700",
+        "@id": "_:bn221279",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24677",
@@ -284,7 +323,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn189701",
+        "@id": "_:bn221280",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28950",
@@ -295,13 +334,18 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn189702",
+        "@id": "_:bn221281",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
           "rdfs:label": "E.A.T. Knowledge Graph Project",
           "@type": "SemanticLabProject"
         }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q157142"
       }
     ]
   }
