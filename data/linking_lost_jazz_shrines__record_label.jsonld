@@ -9,7 +9,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51958",
+        "@id": "_:bn51962",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -18,7 +18,7 @@
         }
       },
       {
-        "@id": "_:bn51959",
+        "@id": "_:bn51963",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -29,7 +29,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51960",
+        "@id": "_:bn51964",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -40,7 +40,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn51961",
+        "@id": "_:bn51965",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18916",
@@ -58,7 +58,7 @@
     ],
     "foundedBy": [
       {
-        "@id": "_:bn51962",
+        "@id": "_:bn51966",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18916",
@@ -85,7 +85,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51963",
+        "@id": "_:bn51967",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -94,7 +94,7 @@
         }
       },
       {
-        "@id": "_:bn51964",
+        "@id": "_:bn51968",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -110,7 +110,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51965",
+        "@id": "_:bn51969",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -121,7 +121,7 @@
     ],
     "differentFrom": [
       {
-        "@id": "_:bn51966",
+        "@id": "_:bn51970",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18835",
@@ -147,69 +147,6 @@
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q22322",
     "rdfs:label": "The Jazz Workshop",
-    "@type": [
-      "RecordLabel",
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn51967",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19051",
-          "rdfs:label": "record label",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn51968",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn51969",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q18807",
-          "rdfs:label": "Linking Lost Jazz Shrines",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q1684492"
-      }
-    ],
-    "foundedBy": [
-      {
-        "@id": "_:bn51970",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q90",
-          "rdfs:label": "Charles Mingus",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q26170",
-            "rdfs:label": "Block 19 of Kwesi Mensah Wali Weeksville Oral History",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q23371/19.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q22458",
-    "rdfs:label": "Chess Records",
     "@type": [
       "RecordLabel",
       "Organization"
@@ -247,12 +184,75 @@
     ],
     "wikidataQid": [
       {
+        "@value": "Q1684492"
+      }
+    ],
+    "foundedBy": [
+      {
+        "@id": "_:bn51974",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q90",
+          "rdfs:label": "Charles Mingus",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q26170",
+            "rdfs:label": "Block 19 of Kwesi Mensah Wali Weeksville Oral History",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q23371/19.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q22458",
+    "rdfs:label": "Chess Records",
+    "@type": [
+      "RecordLabel",
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn51975",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19051",
+          "rdfs:label": "record label",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn51976",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn51977",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q18807",
+          "rdfs:label": "Linking Lost Jazz Shrines",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
         "@value": "Q772494"
       }
     ],
     "employee": [
       {
-        "@id": "_:bn51974",
+        "@id": "_:bn51978",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22442",
@@ -303,7 +303,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51975",
+        "@id": "_:bn51979",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -312,7 +312,7 @@
         }
       },
       {
-        "@id": "_:bn51976",
+        "@id": "_:bn51980",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -323,7 +323,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51977",
+        "@id": "_:bn51981",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -339,7 +339,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn51978",
+        "@id": "_:bn51982",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22458",
@@ -350,7 +350,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn51979",
+        "@id": "_:bn51983",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18941",
@@ -366,7 +366,7 @@
         ]
       },
       {
-        "@id": "_:bn51980",
+        "@id": "_:bn51984",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22442",
@@ -405,7 +405,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51981",
+        "@id": "_:bn51985",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -414,7 +414,7 @@
         }
       },
       {
-        "@id": "_:bn51982",
+        "@id": "_:bn51986",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -425,7 +425,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51983",
+        "@id": "_:bn51987",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -441,7 +441,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn51984",
+        "@id": "_:bn51988",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22458",
@@ -452,7 +452,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn51985",
+        "@id": "_:bn51989",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18941",
@@ -468,7 +468,7 @@
         ]
       },
       {
-        "@id": "_:bn51986",
+        "@id": "_:bn51990",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22442",
@@ -519,7 +519,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51987",
+        "@id": "_:bn51991",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -528,7 +528,7 @@
         }
       },
       {
-        "@id": "_:bn51988",
+        "@id": "_:bn51992",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -539,7 +539,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51989",
+        "@id": "_:bn51993",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -555,7 +555,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn51990",
+        "@id": "_:bn51994",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q90",
@@ -571,7 +571,7 @@
         ]
       },
       {
-        "@id": "_:bn51991",
+        "@id": "_:bn51995",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q66",
@@ -589,7 +589,7 @@
     ],
     "foundedBy": [
       {
-        "@id": "_:bn51992",
+        "@id": "_:bn51996",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q90",
@@ -605,7 +605,7 @@
         ]
       },
       {
-        "@id": "_:bn51993",
+        "@id": "_:bn51997",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q66",
@@ -644,7 +644,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51994",
+        "@id": "_:bn51998",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -653,7 +653,7 @@
         }
       },
       {
-        "@id": "_:bn51995",
+        "@id": "_:bn51999",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -664,7 +664,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn51996",
+        "@id": "_:bn52000",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -680,7 +680,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn51997",
+        "@id": "_:bn52001",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q1424",
@@ -719,7 +719,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn51998",
+        "@id": "_:bn52002",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -728,7 +728,7 @@
         }
       },
       {
-        "@id": "_:bn51999",
+        "@id": "_:bn52003",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -739,7 +739,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn52000",
+        "@id": "_:bn52004",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -759,7 +759,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn52001",
+        "@id": "_:bn52005",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19051",
@@ -768,7 +768,7 @@
         }
       },
       {
-        "@id": "_:bn52002",
+        "@id": "_:bn52006",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -779,7 +779,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn52003",
+        "@id": "_:bn52007",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -795,7 +795,7 @@
     ],
     "employee": [
       {
-        "@id": "_:bn52004",
+        "@id": "_:bn52008",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q81",

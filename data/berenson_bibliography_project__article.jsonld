@@ -1,14 +1,96 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29113",
-    "rdfs:label": "Ibsen's Last Play",
+    "@id": "semlab:Q29034",
+    "rdfs:label": "Jacopo del Sellaio",
     "@type": [
       "Article"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310101",
+        "@id": "_:bn312857",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "https://hdl.handle.net/2027/mdp.39015017555494?urlappend=%3Bseq=268%3Bownerid=13510798897441069-274"
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312858",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28980",
+          "rdfs:label": "German",
+          "@type": "Language"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312859",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29002",
+          "rdfs:label": "Hans Mackowsky",
+          "@type": "Person"
+        }
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "Jacopo del Sellaio",
+          "language": "it"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1899-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312860",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123596519"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29105",
+    "rdfs:label": "The Paris Exhibition des Arts de la Femme",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312861",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -19,7 +101,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310102",
+        "@id": "_:bn312862",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -30,7 +112,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310103",
+        "@id": "_:bn312863",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29103",
@@ -41,7 +123,578 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310104",
+        "@id": "_:bn312864",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28978",
+          "rdfs:label": "English",
+          "@type": "Language"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123345739"
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312865",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27449",
+          "rdfs:label": "Mary Berenson",
+          "@type": "Person"
+        },
+        "objectNamedAs": [
+          "M. W."
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q28985",
+            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
+          }
+        ]
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "The Paris Exhibition des Arts de la Femme",
+          "language": "en"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1892-09-24T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "https://link.gale.com/apps/doc/DX1900362143/NCUK?u=new64731&sid=bookmark-NCUK&pg=11&xid=b8a7dfa1"
+      }
+    ],
+    "volume": [
+      {
+        "@value": "6"
+      }
+    ],
+    "issueNumber": [
+      {
+        "@value": "204"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29106",
+    "rdfs:label": "Some Comments on Correggio in Connection with His Pictures in Dresden",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312866",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312867",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publishedIn": [
+      {
+        "@id": "_:bn312868",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29097",
+          "rdfs:label": "The Knight Errant",
+          "@type": "Publication"
+        }
+      },
+      {
+        "@id": "_:bn312869",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28982",
+          "rdfs:label": "The Study and Criticism of Italian Art",
+          "@type": "Book"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "http://www.jstor.org/stable/25515893"
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312870",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28978",
+          "rdfs:label": "English",
+          "@type": "Language"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123345740"
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312871",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27450",
+          "rdfs:label": "Bernard Berenson",
+          "@type": "Person"
+        },
+        "objectNamedAs": [
+          "Bernhard Berenson"
+        ]
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "Some Comments on Correggio in Connection with His Pictures in Dresden",
+          "language": "en"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1892-10-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 10,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "volume": [
+      {
+        "@value": "1"
+      }
+    ],
+    "issueNumber": [
+      {
+        "@value": "3"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29108",
+    "rdfs:label": "Pictures in Venice as documents about Venetian women",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312872",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312873",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publishedIn": [
+      {
+        "@id": "_:bn312874",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29103",
+          "rdfs:label": "Women's Penny Paper",
+          "@type": "Publication"
+        }
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312875",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28978",
+          "rdfs:label": "English",
+          "@type": "Language"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123345742"
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312876",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27449",
+          "rdfs:label": "Mary Berenson",
+          "@type": "Person"
+        },
+        "objectNamedAs": [
+          "M. W."
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q28985",
+            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
+          }
+        ]
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "Pictures in Venice as documents about Venetian women",
+          "language": "en"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1892-10-29T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "https://link.gale.com/apps/doc/DX1900362338/GDCS?u=new64731&sid=bookmark-GDCS&pg=6&xid=517d0031"
+      }
+    ],
+    "volume": [
+      {
+        "@value": "7"
+      }
+    ],
+    "issueNumber": [
+      {
+        "@value": "209"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29109",
+    "rdfs:label": "The March of Ancona",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312877",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312878",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publishedIn": [
+      {
+        "@id": "_:bn312879",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29103",
+          "rdfs:label": "Women's Penny Paper",
+          "@type": "Publication"
+        }
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312880",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28978",
+          "rdfs:label": "English",
+          "@type": "Language"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123345743"
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312881",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27449",
+          "rdfs:label": "Mary Berenson",
+          "@type": "Person"
+        },
+        "objectNamedAs": [
+          "M. W."
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q28985",
+            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
+          }
+        ]
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "The March of Ancona",
+          "language": "en"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1892-11-26T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "https://link.gale.com/apps/doc/DX1900362496/NCUK?u=new64731&sid=bookmark-NCUK&pg=9&xid=21d40b6c"
+      }
+    ],
+    "volume": [
+      {
+        "@value": "7"
+      }
+    ],
+    "issueNumber": [
+      {
+        "@value": "213"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29110",
+    "rdfs:label": "The Woman Question in Novels. I. Potapenko",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312882",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312883",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publishedIn": [
+      {
+        "@id": "_:bn312884",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29103",
+          "rdfs:label": "Women's Penny Paper",
+          "@type": "Publication"
+        }
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312885",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28978",
+          "rdfs:label": "English",
+          "@type": "Language"
+        }
+      }
+    ],
+    "subtitle": [
+      {
+        "@value": {
+          "text": "I. Potapenko",
+          "language": "en"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q123345744"
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn312886",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27449",
+          "rdfs:label": "Mary Berenson",
+          "@type": "Person"
+        },
+        "objectNamedAs": [
+          "M. W."
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q28985",
+            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
+          }
+        ]
+      }
+    ],
+    "title": [
+      {
+        "@value": {
+          "text": "The Woman Question in Novels",
+          "language": "en"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1893-01-07T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "fullWorkAvailableAtURL": [
+      {
+        "@value": "https://link.gale.com/apps/doc/DX1900363154/NCUK?u=new64731&sid=bookmark-NCUK&pg=9&xid=8739fd1b"
+      }
+    ],
+    "volume": [
+      {
+        "@value": "9"
+      }
+    ],
+    "issueNumber": [
+      {
+        "@value": "219"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29113",
+    "rdfs:label": "Ibsen's Last Play",
+    "@type": [
+      "Article"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn312887",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20638",
+          "rdfs:label": "article",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn312888",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28959",
+          "rdfs:label": "Berenson Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publishedIn": [
+      {
+        "@id": "_:bn312889",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29103",
+          "rdfs:label": "Women's Penny Paper",
+          "@type": "Publication"
+        }
+      }
+    ],
+    "languageOfWork": [
+      {
+        "@id": "_:bn312890",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -57,7 +710,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310105",
+        "@id": "_:bn312891",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -126,7 +779,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310106",
+        "@id": "_:bn312892",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -137,7 +790,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310107",
+        "@id": "_:bn312893",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -148,7 +801,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310108",
+        "@id": "_:bn312894",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -157,7 +810,7 @@
         }
       },
       {
-        "@id": "_:bn310109",
+        "@id": "_:bn312895",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -168,7 +821,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310110",
+        "@id": "_:bn312896",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -184,7 +837,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310111",
+        "@id": "_:bn312897",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -247,7 +900,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310112",
+        "@id": "_:bn312898",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -258,7 +911,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310113",
+        "@id": "_:bn312899",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -269,7 +922,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310114",
+        "@id": "_:bn312900",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29102",
@@ -278,7 +931,7 @@
         }
       },
       {
-        "@id": "_:bn310115",
+        "@id": "_:bn312901",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -294,7 +947,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310116",
+        "@id": "_:bn312902",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -310,7 +963,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310117",
+        "@id": "_:bn312903",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -368,7 +1021,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310118",
+        "@id": "_:bn312904",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -379,7 +1032,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310119",
+        "@id": "_:bn312905",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -390,7 +1043,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310120",
+        "@id": "_:bn312906",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -409,7 +1062,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310121",
+        "@id": "_:bn312907",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -425,7 +1078,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310122",
+        "@id": "_:bn312908",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -483,7 +1136,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310123",
+        "@id": "_:bn312909",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -494,7 +1147,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310124",
+        "@id": "_:bn312910",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -505,7 +1158,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310125",
+        "@id": "_:bn312911",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29087",
@@ -516,7 +1169,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310126",
+        "@id": "_:bn312912",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -552,7 +1205,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310127",
+        "@id": "_:bn312913",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -577,7 +1230,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310128",
+        "@id": "_:bn312914",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -588,7 +1241,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310129",
+        "@id": "_:bn312915",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -599,7 +1252,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310130",
+        "@id": "_:bn312916",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29087",
@@ -610,7 +1263,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310131",
+        "@id": "_:bn312917",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -626,7 +1279,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310132",
+        "@id": "_:bn312918",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -671,7 +1324,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310133",
+        "@id": "_:bn312919",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -682,7 +1335,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310134",
+        "@id": "_:bn312920",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -693,7 +1346,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310135",
+        "@id": "_:bn312921",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29087",
@@ -704,7 +1357,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310136",
+        "@id": "_:bn312922",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -720,7 +1373,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310137",
+        "@id": "_:bn312923",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -765,7 +1418,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310138",
+        "@id": "_:bn312924",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -776,7 +1429,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310139",
+        "@id": "_:bn312925",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -787,7 +1440,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310140",
+        "@id": "_:bn312926",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -796,7 +1449,7 @@
         }
       },
       {
-        "@id": "_:bn310141",
+        "@id": "_:bn312927",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -807,7 +1460,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310142",
+        "@id": "_:bn312928",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -823,7 +1476,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310143",
+        "@id": "_:bn312929",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -886,7 +1539,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310144",
+        "@id": "_:bn312930",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -897,7 +1550,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310145",
+        "@id": "_:bn312931",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -908,7 +1561,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310146",
+        "@id": "_:bn312932",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29098",
@@ -919,7 +1572,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310147",
+        "@id": "_:bn312933",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -935,7 +1588,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310148",
+        "@id": "_:bn312934",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -998,7 +1651,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310149",
+        "@id": "_:bn312935",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1009,7 +1662,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310150",
+        "@id": "_:bn312936",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1020,7 +1673,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310151",
+        "@id": "_:bn312937",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29087",
@@ -1031,7 +1684,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310152",
+        "@id": "_:bn312938",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -1047,7 +1700,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310153",
+        "@id": "_:bn312939",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -1092,7 +1745,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310154",
+        "@id": "_:bn312940",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1103,7 +1756,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310155",
+        "@id": "_:bn312941",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1114,7 +1767,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310156",
+        "@id": "_:bn312942",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -1123,7 +1776,7 @@
         }
       },
       {
-        "@id": "_:bn310157",
+        "@id": "_:bn312943",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -1134,7 +1787,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310158",
+        "@id": "_:bn312944",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -1150,7 +1803,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310159",
+        "@id": "_:bn312945",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -1213,7 +1866,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310160",
+        "@id": "_:bn312946",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1224,7 +1877,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310161",
+        "@id": "_:bn312947",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1235,7 +1888,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310162",
+        "@id": "_:bn312948",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -1246,7 +1899,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310163",
+        "@id": "_:bn312949",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -1262,7 +1915,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310164",
+        "@id": "_:bn312950",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -1320,7 +1973,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310165",
+        "@id": "_:bn312951",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1331,7 +1984,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310166",
+        "@id": "_:bn312952",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1342,7 +1995,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310167",
+        "@id": "_:bn312953",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29095",
@@ -1353,7 +2006,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310168",
+        "@id": "_:bn312954",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -1369,7 +2022,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310169",
+        "@id": "_:bn312955",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -1429,7 +2082,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310170",
+        "@id": "_:bn312956",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1440,7 +2093,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310171",
+        "@id": "_:bn312957",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1451,7 +2104,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310172",
+        "@id": "_:bn312958",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -1462,7 +2115,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310173",
+        "@id": "_:bn312959",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -1478,7 +2131,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310174",
+        "@id": "_:bn312960",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -1547,7 +2200,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310175",
+        "@id": "_:bn312961",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1558,7 +2211,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310176",
+        "@id": "_:bn312962",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1569,7 +2222,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310177",
+        "@id": "_:bn312963",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -1578,7 +2231,7 @@
         }
       },
       {
-        "@id": "_:bn310178",
+        "@id": "_:bn312964",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -1589,7 +2242,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310179",
+        "@id": "_:bn312965",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -1605,7 +2258,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310180",
+        "@id": "_:bn312966",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -1668,7 +2321,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310181",
+        "@id": "_:bn312967",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1679,7 +2332,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310182",
+        "@id": "_:bn312968",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1690,7 +2343,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310183",
+        "@id": "_:bn312969",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29100",
@@ -1701,7 +2354,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310184",
+        "@id": "_:bn312970",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -1717,7 +2370,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310185",
+        "@id": "_:bn312971",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -1777,7 +2430,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310186",
+        "@id": "_:bn312972",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1788,7 +2441,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310187",
+        "@id": "_:bn312973",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1799,7 +2452,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310188",
+        "@id": "_:bn312974",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -1810,7 +2463,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310189",
+        "@id": "_:bn312975",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -1826,7 +2479,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310190",
+        "@id": "_:bn312976",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -1889,7 +2542,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310191",
+        "@id": "_:bn312977",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -1900,7 +2553,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310192",
+        "@id": "_:bn312978",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -1911,7 +2564,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310193",
+        "@id": "_:bn312979",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -1922,7 +2575,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310194",
+        "@id": "_:bn312980",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -1938,7 +2591,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310195",
+        "@id": "_:bn312981",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -1995,7 +2648,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310196",
+        "@id": "_:bn312982",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2006,7 +2659,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310197",
+        "@id": "_:bn312983",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2017,7 +2670,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310198",
+        "@id": "_:bn312984",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2026,7 +2679,7 @@
         }
       },
       {
-        "@id": "_:bn310199",
+        "@id": "_:bn312985",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -2037,7 +2690,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310200",
+        "@id": "_:bn312986",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2053,7 +2706,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310201",
+        "@id": "_:bn312987",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2116,7 +2769,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310202",
+        "@id": "_:bn312988",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2127,7 +2780,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310203",
+        "@id": "_:bn312989",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2138,7 +2791,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310204",
+        "@id": "_:bn312990",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2147,7 +2800,7 @@
         }
       },
       {
-        "@id": "_:bn310205",
+        "@id": "_:bn312991",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -2158,7 +2811,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310206",
+        "@id": "_:bn312992",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2174,7 +2827,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310207",
+        "@id": "_:bn312993",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2237,7 +2890,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310208",
+        "@id": "_:bn312994",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2248,7 +2901,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310209",
+        "@id": "_:bn312995",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2259,7 +2912,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310210",
+        "@id": "_:bn312996",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29089",
@@ -2275,7 +2928,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310211",
+        "@id": "_:bn312997",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2291,7 +2944,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310212",
+        "@id": "_:bn312998",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -2338,7 +2991,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310213",
+        "@id": "_:bn312999",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2349,7 +3002,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310214",
+        "@id": "_:bn313000",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2360,7 +3013,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310215",
+        "@id": "_:bn313001",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2369,7 +3022,7 @@
         }
       },
       {
-        "@id": "_:bn310216",
+        "@id": "_:bn313002",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -2380,7 +3033,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310217",
+        "@id": "_:bn313003",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2396,7 +3049,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310218",
+        "@id": "_:bn313004",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2459,7 +3112,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310219",
+        "@id": "_:bn313005",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2470,7 +3123,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310220",
+        "@id": "_:bn313006",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2481,7 +3134,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310221",
+        "@id": "_:bn313007",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2492,7 +3145,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310222",
+        "@id": "_:bn313008",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2508,7 +3161,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310223",
+        "@id": "_:bn313009",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2565,7 +3218,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310224",
+        "@id": "_:bn313010",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2576,7 +3229,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310225",
+        "@id": "_:bn313011",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2587,7 +3240,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310226",
+        "@id": "_:bn313012",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29085",
@@ -2596,7 +3249,7 @@
         }
       },
       {
-        "@id": "_:bn310227",
+        "@id": "_:bn313013",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -2612,7 +3265,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310228",
+        "@id": "_:bn313014",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -2628,7 +3281,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310229",
+        "@id": "_:bn313015",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2680,7 +3333,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310230",
+        "@id": "_:bn313016",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2691,7 +3344,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310231",
+        "@id": "_:bn313017",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2702,7 +3355,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310232",
+        "@id": "_:bn313018",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2711,7 +3364,7 @@
         }
       },
       {
-        "@id": "_:bn310233",
+        "@id": "_:bn313019",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -2722,7 +3375,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310234",
+        "@id": "_:bn313020",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2752,7 +3405,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310235",
+        "@id": "_:bn313021",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2809,7 +3462,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310236",
+        "@id": "_:bn313022",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2820,7 +3473,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310237",
+        "@id": "_:bn313023",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2831,7 +3484,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310238",
+        "@id": "_:bn313024",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -2840,7 +3493,7 @@
         }
       },
       {
-        "@id": "_:bn310239",
+        "@id": "_:bn313025",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28982",
@@ -2851,7 +3504,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310240",
+        "@id": "_:bn313026",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -2881,7 +3534,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310241",
+        "@id": "_:bn313027",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -2938,7 +3591,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310242",
+        "@id": "_:bn313028",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -2949,7 +3602,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310243",
+        "@id": "_:bn313029",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -2960,7 +3613,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310244",
+        "@id": "_:bn313030",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22213",
@@ -2971,7 +3624,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310245",
+        "@id": "_:bn313031",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -2987,7 +3640,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310246",
+        "@id": "_:bn313032",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3044,7 +3697,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310247",
+        "@id": "_:bn313033",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3055,7 +3708,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310248",
+        "@id": "_:bn313034",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3066,7 +3719,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310249",
+        "@id": "_:bn313035",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29092",
@@ -3077,7 +3730,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310250",
+        "@id": "_:bn313036",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -3093,7 +3746,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310251",
+        "@id": "_:bn313037",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -3148,7 +3801,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310252",
+        "@id": "_:bn313038",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3159,7 +3812,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310253",
+        "@id": "_:bn313039",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3170,7 +3823,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310254",
+        "@id": "_:bn313040",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -3181,7 +3834,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310255",
+        "@id": "_:bn313041",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -3197,7 +3850,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310256",
+        "@id": "_:bn313042",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3254,7 +3907,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310257",
+        "@id": "_:bn313043",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3265,7 +3918,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310258",
+        "@id": "_:bn313044",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3276,7 +3929,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310259",
+        "@id": "_:bn313045",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29092",
@@ -3287,7 +3940,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310260",
+        "@id": "_:bn313046",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -3303,7 +3956,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310261",
+        "@id": "_:bn313047",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -3358,7 +4011,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310262",
+        "@id": "_:bn313048",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3369,7 +4022,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310263",
+        "@id": "_:bn313049",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3380,7 +4033,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310264",
+        "@id": "_:bn313050",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29092",
@@ -3389,7 +4042,7 @@
         }
       },
       {
-        "@id": "_:bn310265",
+        "@id": "_:bn313051",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -3400,7 +4053,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310266",
+        "@id": "_:bn313052",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -3416,7 +4069,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310267",
+        "@id": "_:bn313053",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3468,7 +4121,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310268",
+        "@id": "_:bn313054",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3479,7 +4132,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310269",
+        "@id": "_:bn313055",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3490,7 +4143,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310270",
+        "@id": "_:bn313056",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29090",
@@ -3499,7 +4152,7 @@
         }
       },
       {
-        "@id": "_:bn310271",
+        "@id": "_:bn313057",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -3515,7 +4168,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310272",
+        "@id": "_:bn313058",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -3531,7 +4184,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310273",
+        "@id": "_:bn313059",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3589,7 +4242,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310274",
+        "@id": "_:bn313060",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3600,7 +4253,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310275",
+        "@id": "_:bn313061",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3611,7 +4264,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310276",
+        "@id": "_:bn313062",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -3620,7 +4273,7 @@
         }
       },
       {
-        "@id": "_:bn310277",
+        "@id": "_:bn313063",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28983",
@@ -3631,7 +4284,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310278",
+        "@id": "_:bn313064",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -3647,7 +4300,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310279",
+        "@id": "_:bn313065",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3710,7 +4363,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310280",
+        "@id": "_:bn313066",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3721,7 +4374,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310281",
+        "@id": "_:bn313067",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3732,7 +4385,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310282",
+        "@id": "_:bn313068",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29099",
@@ -3748,7 +4401,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310283",
+        "@id": "_:bn313069",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -3764,7 +4417,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310284",
+        "@id": "_:bn313070",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -3812,7 +4465,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310285",
+        "@id": "_:bn313071",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3823,7 +4476,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310286",
+        "@id": "_:bn313072",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3834,7 +4487,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310287",
+        "@id": "_:bn313073",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29092",
@@ -3845,7 +4498,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310288",
+        "@id": "_:bn313074",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -3861,7 +4514,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310289",
+        "@id": "_:bn313075",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -3913,7 +4566,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310290",
+        "@id": "_:bn313076",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -3924,7 +4577,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310291",
+        "@id": "_:bn313077",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -3935,7 +4588,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310292",
+        "@id": "_:bn313078",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29086",
@@ -3946,7 +4599,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310293",
+        "@id": "_:bn313079",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -3962,7 +4615,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310294",
+        "@id": "_:bn313080",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -4025,7 +4678,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310295",
+        "@id": "_:bn313081",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4036,7 +4689,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310296",
+        "@id": "_:bn313082",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4047,7 +4700,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310297",
+        "@id": "_:bn313083",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29086",
@@ -4058,7 +4711,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310298",
+        "@id": "_:bn313084",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -4074,7 +4727,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310299",
+        "@id": "_:bn313085",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -4137,7 +4790,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310300",
+        "@id": "_:bn313086",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4148,7 +4801,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310301",
+        "@id": "_:bn313087",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4159,7 +4812,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310302",
+        "@id": "_:bn313088",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29096",
@@ -4178,7 +4831,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310303",
+        "@id": "_:bn313089",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -4194,7 +4847,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310304",
+        "@id": "_:bn313090",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -4246,7 +4899,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310305",
+        "@id": "_:bn313091",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4257,7 +4910,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310306",
+        "@id": "_:bn313092",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4268,7 +4921,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310307",
+        "@id": "_:bn313093",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29096",
@@ -4287,7 +4940,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310308",
+        "@id": "_:bn313094",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -4311,7 +4964,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310309",
+        "@id": "_:bn313095",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -4363,7 +5016,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310310",
+        "@id": "_:bn313096",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4374,7 +5027,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310311",
+        "@id": "_:bn313097",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4385,7 +5038,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310312",
+        "@id": "_:bn313098",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29096",
@@ -4404,7 +5057,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310313",
+        "@id": "_:bn313099",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -4428,7 +5081,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310314",
+        "@id": "_:bn313100",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27450",
@@ -4480,7 +5133,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310315",
+        "@id": "_:bn313101",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4491,7 +5144,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310316",
+        "@id": "_:bn313102",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4502,7 +5155,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310317",
+        "@id": "_:bn313103",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29092",
@@ -4513,7 +5166,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310318",
+        "@id": "_:bn313104",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28978",
@@ -4529,7 +5182,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310319",
+        "@id": "_:bn313105",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -4581,7 +5234,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310320",
+        "@id": "_:bn313106",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4592,7 +5245,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310321",
+        "@id": "_:bn313107",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4603,7 +5256,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310322",
+        "@id": "_:bn313108",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -4622,7 +5275,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310323",
+        "@id": "_:bn313109",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -4652,7 +5305,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310324",
+        "@id": "_:bn313110",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -4704,7 +5357,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310325",
+        "@id": "_:bn313111",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -4715,7 +5368,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310326",
+        "@id": "_:bn313112",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
@@ -4726,7 +5379,7 @@
     ],
     "publishedIn": [
       {
-        "@id": "_:bn310327",
+        "@id": "_:bn313113",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29088",
@@ -4745,7 +5398,7 @@
     ],
     "languageOfWork": [
       {
-        "@id": "_:bn310328",
+        "@id": "_:bn313114",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28979",
@@ -4775,7 +5428,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn310329",
+        "@id": "_:bn313115",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27449",
@@ -4820,659 +5473,6 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29034",
-    "rdfs:label": "Jacopo del Sellaio",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310330",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "https://hdl.handle.net/2027/mdp.39015017555494?urlappend=%3Bseq=268%3Bownerid=13510798897441069-274"
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310331",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28980",
-          "rdfs:label": "German",
-          "@type": "Language"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310332",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29002",
-          "rdfs:label": "Hans Mackowsky",
-          "@type": "Person"
-        }
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "Jacopo del Sellaio",
-          "language": "it"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1899-00-00T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 9,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310333",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123596519"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29105",
-    "rdfs:label": "The Paris Exhibition des Arts de la Femme",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310334",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310335",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publishedIn": [
-      {
-        "@id": "_:bn310336",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29103",
-          "rdfs:label": "Women's Penny Paper",
-          "@type": "Publication"
-        }
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310337",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28978",
-          "rdfs:label": "English",
-          "@type": "Language"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123345739"
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310338",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27449",
-          "rdfs:label": "Mary Berenson",
-          "@type": "Person"
-        },
-        "objectNamedAs": [
-          "M. W."
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q28985",
-            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
-          }
-        ]
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "The Paris Exhibition des Arts de la Femme",
-          "language": "en"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1892-09-24T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 11,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "https://link.gale.com/apps/doc/DX1900362143/NCUK?u=new64731&sid=bookmark-NCUK&pg=11&xid=b8a7dfa1"
-      }
-    ],
-    "volume": [
-      {
-        "@value": "6"
-      }
-    ],
-    "issueNumber": [
-      {
-        "@value": "204"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29106",
-    "rdfs:label": "Some Comments on Correggio in Connection with His Pictures in Dresden",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310339",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310340",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publishedIn": [
-      {
-        "@id": "_:bn310341",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29097",
-          "rdfs:label": "The Knight Errant",
-          "@type": "Publication"
-        }
-      },
-      {
-        "@id": "_:bn310342",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28982",
-          "rdfs:label": "The Study and Criticism of Italian Art",
-          "@type": "Book"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "http://www.jstor.org/stable/25515893"
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310343",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28978",
-          "rdfs:label": "English",
-          "@type": "Language"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123345740"
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310344",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27450",
-          "rdfs:label": "Bernard Berenson",
-          "@type": "Person"
-        },
-        "objectNamedAs": [
-          "Bernhard Berenson"
-        ]
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "Some Comments on Correggio in Connection with His Pictures in Dresden",
-          "language": "en"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1892-10-00T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 10,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "volume": [
-      {
-        "@value": "1"
-      }
-    ],
-    "issueNumber": [
-      {
-        "@value": "3"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29108",
-    "rdfs:label": "Pictures in Venice as documents about Venetian women",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310345",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310346",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publishedIn": [
-      {
-        "@id": "_:bn310347",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29103",
-          "rdfs:label": "Women's Penny Paper",
-          "@type": "Publication"
-        }
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310348",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28978",
-          "rdfs:label": "English",
-          "@type": "Language"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123345742"
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310349",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27449",
-          "rdfs:label": "Mary Berenson",
-          "@type": "Person"
-        },
-        "objectNamedAs": [
-          "M. W."
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q28985",
-            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
-          }
-        ]
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "Pictures in Venice as documents about Venetian women",
-          "language": "en"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1892-10-29T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 11,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "https://link.gale.com/apps/doc/DX1900362338/GDCS?u=new64731&sid=bookmark-GDCS&pg=6&xid=517d0031"
-      }
-    ],
-    "volume": [
-      {
-        "@value": "7"
-      }
-    ],
-    "issueNumber": [
-      {
-        "@value": "209"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29109",
-    "rdfs:label": "The March of Ancona",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310350",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310351",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publishedIn": [
-      {
-        "@id": "_:bn310352",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29103",
-          "rdfs:label": "Women's Penny Paper",
-          "@type": "Publication"
-        }
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310353",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28978",
-          "rdfs:label": "English",
-          "@type": "Language"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123345743"
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310354",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27449",
-          "rdfs:label": "Mary Berenson",
-          "@type": "Person"
-        },
-        "objectNamedAs": [
-          "M. W."
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q28985",
-            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
-          }
-        ]
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "The March of Ancona",
-          "language": "en"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1892-11-26T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 11,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "https://link.gale.com/apps/doc/DX1900362496/NCUK?u=new64731&sid=bookmark-NCUK&pg=9&xid=21d40b6c"
-      }
-    ],
-    "volume": [
-      {
-        "@value": "7"
-      }
-    ],
-    "issueNumber": [
-      {
-        "@value": "213"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q29110",
-    "rdfs:label": "The Woman Question in Novels. I. Potapenko",
-    "@type": [
-      "Article"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn310355",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20638",
-          "rdfs:label": "article",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn310356",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28959",
-          "rdfs:label": "Berenson Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publishedIn": [
-      {
-        "@id": "_:bn310357",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29103",
-          "rdfs:label": "Women's Penny Paper",
-          "@type": "Publication"
-        }
-      }
-    ],
-    "languageOfWork": [
-      {
-        "@id": "_:bn310358",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28978",
-          "rdfs:label": "English",
-          "@type": "Language"
-        }
-      }
-    ],
-    "subtitle": [
-      {
-        "@value": {
-          "text": "I. Potapenko",
-          "language": "en"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q123345744"
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn310359",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27449",
-          "rdfs:label": "Mary Berenson",
-          "@type": "Person"
-        },
-        "objectNamedAs": [
-          "M. W."
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q28985",
-            "rdfs:label": "Mary Berenson and the conception of connoisseurship"
-          }
-        ]
-      }
-    ],
-    "title": [
-      {
-        "@value": {
-          "text": "The Woman Question in Novels",
-          "language": "en"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1893-01-07T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 11,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "fullWorkAvailableAtURL": [
-      {
-        "@value": "https://link.gale.com/apps/doc/DX1900363154/NCUK?u=new64731&sid=bookmark-NCUK&pg=9&xid=8739fd1b"
-      }
-    ],
-    "volume": [
-      {
-        "@value": "9"
-      }
-    ],
-    "issueNumber": [
-      {
-        "@value": "219"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q30042",
     "rdfs:label": "Promoting \u00abNew Art Criticism\u00bb: Bernard Berenson\u2019s Botticelli Battles and the Birth of the Amico di Sandro",
     "wikidataQid": [
@@ -5485,7 +5485,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn310360",
+        "@id": "_:bn313116",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20638",
@@ -5496,7 +5496,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn310361",
+        "@id": "_:bn313117",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28959",
