@@ -202,126 +202,11 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25666",
-    "rdfs:label": "Chuang Yen Monastery",
-    "@type": [
-      "Monastery",
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282810",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q25667",
-          "rdfs:label": "monastery",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn282811",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn282812",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q2544829"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25670",
-    "rdfs:label": "ChaShaMa",
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282813",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn282814",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q5087261"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25671",
-    "rdfs:label": "Downtown Community Television Center",
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282815",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn282816",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q5303407"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q25480",
     "rdfs:label": "ABC No Rio",
     "partOfProject": [
       {
-        "@id": "_:bn282817",
+        "@id": "_:bn282810",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -340,11 +225,113 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282818",
+        "@id": "_:bn282811",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
           "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn282812",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25482",
+    "rdfs:label": "Asian American Arts Alliance",
+    "partOfProject": [
+      {
+        "@id": "_:bn282813",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q111501608"
+      }
+    ],
+    "@type": [
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282814",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn282815",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25483",
+    "rdfs:label": "Asian American Arts Centre",
+    "partOfProject": [
+      {
+        "@id": "_:bn282816",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q4806558"
+      }
+    ],
+    "@type": [
+      "Organization",
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282817",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn282818",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
           "@type": "Class"
         }
       }
@@ -363,8 +350,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25482",
-    "rdfs:label": "Asian American Arts Alliance",
+    "@id": "semlab:Q25484",
+    "rdfs:label": "Asian CineVision",
     "partOfProject": [
       {
         "@id": "_:bn282820",
@@ -378,7 +365,7 @@
     ],
     "wikidataQid": [
       {
-        "@value": "Q111501608"
+        "@value": "Q105888338"
       }
     ],
     "@type": [
@@ -409,8 +396,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25483",
-    "rdfs:label": "Asian American Arts Centre",
+    "@id": "semlab:Q25485",
+    "rdfs:label": "Basement Workshop",
     "partOfProject": [
       {
         "@id": "_:bn282823",
@@ -424,7 +411,7 @@
     ],
     "wikidataQid": [
       {
-        "@value": "Q4806558"
+        "@value": "Q20979200"
       }
     ],
     "@type": [
@@ -465,113 +452,11 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25484",
-    "rdfs:label": "Asian CineVision",
-    "partOfProject": [
-      {
-        "@id": "_:bn282827",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q105888338"
-      }
-    ],
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282828",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn282829",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25485",
-    "rdfs:label": "Basement Workshop",
-    "partOfProject": [
-      {
-        "@id": "_:bn282830",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q20979200"
-      }
-    ],
-    "@type": [
-      "Organization",
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282831",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn282832",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn282833",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q25486",
     "rdfs:label": "Bronx River Art Center",
     "partOfProject": [
       {
-        "@id": "_:bn282834",
+        "@id": "_:bn282827",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -591,7 +476,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282835",
+        "@id": "_:bn282828",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -600,7 +485,7 @@
         }
       },
       {
-        "@id": "_:bn282836",
+        "@id": "_:bn282829",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -611,7 +496,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282837",
+        "@id": "_:bn282830",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -627,7 +512,7 @@
     "rdfs:label": "Buckham Gallery",
     "partOfProject": [
       {
-        "@id": "_:bn282838",
+        "@id": "_:bn282831",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -647,7 +532,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282839",
+        "@id": "_:bn282832",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -656,7 +541,7 @@
         }
       },
       {
-        "@id": "_:bn282840",
+        "@id": "_:bn282833",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -672,7 +557,7 @@
     "rdfs:label": "Charles B. Wang Community Health Center",
     "partOfProject": [
       {
-        "@id": "_:bn282841",
+        "@id": "_:bn282834",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -691,7 +576,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282842",
+        "@id": "_:bn282835",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -702,7 +587,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282843",
+        "@id": "_:bn282836",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -718,7 +603,7 @@
     "rdfs:label": "Chatham Green Cooperative",
     "partOfProject": [
       {
-        "@id": "_:bn282844",
+        "@id": "_:bn282837",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -737,7 +622,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282845",
+        "@id": "_:bn282838",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -748,7 +633,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282846",
+        "@id": "_:bn282839",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -764,7 +649,7 @@
     "rdfs:label": "China Institute in America",
     "partOfProject": [
       {
-        "@id": "_:bn282847",
+        "@id": "_:bn282840",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -783,7 +668,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282848",
+        "@id": "_:bn282841",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -799,7 +684,7 @@
     "rdfs:label": "Chinatown Manpower Project",
     "partOfProject": [
       {
-        "@id": "_:bn282849",
+        "@id": "_:bn282842",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -818,7 +703,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282850",
+        "@id": "_:bn282843",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -829,7 +714,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282851",
+        "@id": "_:bn282844",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -845,7 +730,7 @@
     "rdfs:label": "Chinatown Partnership Local Development Corporation",
     "partOfProject": [
       {
-        "@id": "_:bn282852",
+        "@id": "_:bn282845",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -864,7 +749,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282853",
+        "@id": "_:bn282846",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -880,7 +765,7 @@
     "rdfs:label": "City Gallery of the New York City Department of Cultural Affairs",
     "partOfProject": [
       {
-        "@id": "_:bn282854",
+        "@id": "_:bn282847",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -900,7 +785,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282855",
+        "@id": "_:bn282848",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -909,7 +794,7 @@
         }
       },
       {
-        "@id": "_:bn282856",
+        "@id": "_:bn282849",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -920,7 +805,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282857",
+        "@id": "_:bn282850",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -936,7 +821,7 @@
     "rdfs:label": "Contact Singapore",
     "partOfProject": [
       {
-        "@id": "_:bn282858",
+        "@id": "_:bn282851",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -955,7 +840,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282859",
+        "@id": "_:bn282852",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -971,7 +856,7 @@
     "rdfs:label": "Dieu Donn\u00e9",
     "partOfProject": [
       {
-        "@id": "_:bn282860",
+        "@id": "_:bn282853",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -990,7 +875,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282861",
+        "@id": "_:bn282854",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1001,7 +886,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282862",
+        "@id": "_:bn282855",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -1017,7 +902,7 @@
     "rdfs:label": "Henry Street Settlement",
     "partOfProject": [
       {
-        "@id": "_:bn282863",
+        "@id": "_:bn282856",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1037,7 +922,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282864",
+        "@id": "_:bn282857",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1046,7 +931,7 @@
         }
       },
       {
-        "@id": "_:bn282865",
+        "@id": "_:bn282858",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -1057,7 +942,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282866",
+        "@id": "_:bn282859",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -1068,7 +953,7 @@
     ],
     "performedAt": [
       {
-        "@id": "_:bn282867",
+        "@id": "_:bn282860",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22587",
@@ -1094,7 +979,7 @@
     "rdfs:label": "Jamaica Center for Arts & Learning",
     "partOfProject": [
       {
-        "@id": "_:bn282868",
+        "@id": "_:bn282861",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1114,7 +999,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282869",
+        "@id": "_:bn282862",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1123,7 +1008,7 @@
         }
       },
       {
-        "@id": "_:bn282870",
+        "@id": "_:bn282863",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -1134,7 +1019,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282871",
+        "@id": "_:bn282864",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -1150,7 +1035,7 @@
     "rdfs:label": "Kenkeleba House",
     "partOfProject": [
       {
-        "@id": "_:bn282872",
+        "@id": "_:bn282865",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1170,7 +1055,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282873",
+        "@id": "_:bn282866",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1179,7 +1064,7 @@
         }
       },
       {
-        "@id": "_:bn282874",
+        "@id": "_:bn282867",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -1190,7 +1075,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282875",
+        "@id": "_:bn282868",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -1206,7 +1091,7 @@
     "rdfs:label": "Lower Manhattan Cultural Council",
     "partOfProject": [
       {
-        "@id": "_:bn282876",
+        "@id": "_:bn282869",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1225,7 +1110,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282877",
+        "@id": "_:bn282870",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1236,7 +1121,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282878",
+        "@id": "_:bn282871",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -1252,7 +1137,7 @@
     "rdfs:label": "September 11th Fund",
     "partOfProject": [
       {
-        "@id": "_:bn282879",
+        "@id": "_:bn282872",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1271,7 +1156,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282880",
+        "@id": "_:bn282873",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1287,7 +1172,7 @@
     "rdfs:label": "Singapore International Foundation",
     "partOfProject": [
       {
-        "@id": "_:bn282881",
+        "@id": "_:bn282874",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1306,7 +1191,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282882",
+        "@id": "_:bn282875",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1322,7 +1207,7 @@
     "rdfs:label": "Sumei Multidisciplinary Arts Center",
     "partOfProject": [
       {
-        "@id": "_:bn282883",
+        "@id": "_:bn282876",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1342,7 +1227,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282884",
+        "@id": "_:bn282877",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1351,7 +1236,7 @@
         }
       },
       {
-        "@id": "_:bn282885",
+        "@id": "_:bn282878",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -1362,7 +1247,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282886",
+        "@id": "_:bn282879",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q25530",
@@ -1378,7 +1263,7 @@
     "rdfs:label": "The Clemente Soto Velez Cultural and Educational Center",
     "partOfProject": [
       {
-        "@id": "_:bn282887",
+        "@id": "_:bn282880",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1398,11 +1283,113 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282888",
+        "@id": "_:bn282881",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn282882",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn282883",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25519",
+    "rdfs:label": "The Korea Society",
+    "partOfProject": [
+      {
+        "@id": "_:bn282884",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q85807672"
+      }
+    ],
+    "@type": [
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282885",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn282886",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25522",
+    "rdfs:label": "WhiteBox",
+    "partOfProject": [
+      {
+        "@id": "_:bn282887",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q55637603"
+      }
+    ],
+    "@type": [
+      "ArtGallery",
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282888",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24537",
+          "rdfs:label": "art gallery",
           "@type": "Class"
         }
       },
@@ -1430,113 +1417,11 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25519",
-    "rdfs:label": "The Korea Society",
-    "partOfProject": [
-      {
-        "@id": "_:bn282891",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q85807672"
-      }
-    ],
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282892",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn282893",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25522",
-    "rdfs:label": "WhiteBox",
-    "partOfProject": [
-      {
-        "@id": "_:bn282894",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q55637603"
-      }
-    ],
-    "@type": [
-      "ArtGallery",
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn282895",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24537",
-          "rdfs:label": "art gallery",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn282896",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn282897",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q25523",
     "rdfs:label": "Wunsch Arts Center",
     "partOfProject": [
       {
-        "@id": "_:bn282898",
+        "@id": "_:bn282891",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1556,7 +1441,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282899",
+        "@id": "_:bn282892",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -1565,7 +1450,7 @@
         }
       },
       {
-        "@id": "_:bn282900",
+        "@id": "_:bn282893",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -1576,7 +1461,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn282901",
+        "@id": "_:bn282894",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q25531",
@@ -1592,7 +1477,7 @@
     "rdfs:label": "Zuni Icosahedron",
     "partOfProject": [
       {
-        "@id": "_:bn282902",
+        "@id": "_:bn282895",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -1611,13 +1496,128 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn282903",
+        "@id": "_:bn282896",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
           "rdfs:label": "organization",
           "@type": "Class"
         }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25666",
+    "rdfs:label": "Chuang Yen Monastery",
+    "@type": [
+      "Monastery",
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282897",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q25667",
+          "rdfs:label": "monastery",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn282898",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn282899",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q2544829"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25670",
+    "rdfs:label": "ChaShaMa",
+    "@type": [
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282900",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn282901",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q5087261"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25671",
+    "rdfs:label": "Downtown Community Television Center",
+    "@type": [
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn282902",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn282903",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q5303407"
       }
     ]
   }
