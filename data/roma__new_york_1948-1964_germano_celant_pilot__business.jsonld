@@ -1,19 +1,19 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q30539",
-    "rdfs:label": "Charles Egan Gallery",
+    "@id": "semlab:Q19590",
+    "rdfs:label": "Sidney Janis Gallery",
     "@type": [
-      "ArtGallery",
-      "Business"
+      "Business",
+      "ArtGallery"
     ],
     "instanceOf": [
       {
         "@id": "_:bn313155",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q24537",
-          "rdfs:label": "art gallery",
+          "@id": "semlab:Q19085",
+          "rdfs:label": "business",
           "@type": "Class"
         }
       },
@@ -21,8 +21,8 @@
         "@id": "_:bn313156",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19085",
-          "rdfs:label": "business",
+          "@id": "semlab:Q24537",
+          "rdfs:label": "art gallery",
           "@type": "Class"
         }
       }
@@ -32,186 +32,13 @@
         "@id": "_:bn313157",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn313158",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q30541",
-    "rdfs:label": "Galleria dell'Obelisco",
-    "@type": [
-      "ArtGallery",
-      "Business"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn313159",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24537",
-          "rdfs:label": "art gallery",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn313160",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19085",
-          "rdfs:label": "business",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn313161",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn313162",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28971",
-          "rdfs:label": "Rome (Italy)",
-          "@type": "City"
-        },
-        "streetAddress": [
-          {
-            "text": "Via Sistina 146",
-            "language": "it"
-          }
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q30294",
-            "rdfs:label": "1948 (Roma-New York Chapter)"
-          }
-        ],
-        "pageNumber": [
-          "46"
-        ]
-      }
-    ],
-    "foundedBy": [
-      {
-        "@id": "_:bn313163",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q30280",
-          "rdfs:label": "Gaspero Del Corso",
-          "@type": "Person"
-        },
-        "startTime": [
-          "+1946-11-00T00:00:00Z"
-        ],
-        "location": [
-          {
-            "@id": "semlab:Q28971",
-            "rdfs:label": "Rome (Italy)"
-          }
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q30294",
-            "rdfs:label": "1948 (Roma-New York Chapter)"
-          }
-        ],
-        "pageNumber": [
-          "46"
-        ]
-      },
-      {
-        "@id": "_:bn313164",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q30281",
-          "rdfs:label": "Irene Brin",
-          "@type": "Person"
-        },
-        "startTime": [
-          "+1946-11-00T00:00:00Z"
-        ],
-        "location": [
-          {
-            "@id": "semlab:Q28971",
-            "rdfs:label": "Rome (Italy)"
-          }
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q30294",
-            "rdfs:label": "1948 (Roma-New York Chapter)"
-          }
-        ],
-        "pageNumber": [
-          "46"
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q19590",
-    "rdfs:label": "Sidney Janis Gallery",
-    "@type": [
-      "Business",
-      "ArtGallery"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn313165",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19085",
-          "rdfs:label": "business",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn313166",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24537",
-          "rdfs:label": "art gallery",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn313167",
-        "@type": "RelEvent",
-        "agentObj": {
           "@id": "semlab:Q19104",
           "rdfs:label": "E.A.T. Knowledge Graph Project",
           "@type": "SemanticLabProject"
         }
       },
       {
-        "@id": "_:bn313168",
+        "@id": "_:bn313158",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -227,7 +54,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn313169",
+        "@id": "_:bn313159",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -275,7 +102,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn313170",
+        "@id": "_:bn313160",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -284,7 +111,7 @@
         }
       },
       {
-        "@id": "_:bn313171",
+        "@id": "_:bn313161",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19085",
@@ -295,7 +122,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn313172",
+        "@id": "_:bn313162",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -306,7 +133,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn313173",
+        "@id": "_:bn313163",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28971",
@@ -326,7 +153,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn313174",
+        "@id": "_:bn313164",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -335,7 +162,7 @@
         }
       },
       {
-        "@id": "_:bn313175",
+        "@id": "_:bn313165",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19085",
@@ -346,7 +173,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn313176",
+        "@id": "_:bn313166",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -357,7 +184,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn313177",
+        "@id": "_:bn313167",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -382,7 +209,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn313178",
+        "@id": "_:bn313168",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -391,7 +218,7 @@
         }
       },
       {
-        "@id": "_:bn313179",
+        "@id": "_:bn313169",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19085",
@@ -402,7 +229,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn313180",
+        "@id": "_:bn313170",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -413,7 +240,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn313181",
+        "@id": "_:bn313171",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -424,13 +251,186 @@
     ],
     "foundedBy": [
       {
-        "@id": "_:bn313182",
+        "@id": "_:bn313172",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30399",
           "rdfs:label": "Catherine Viviano",
           "@type": "Person"
         }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q30539",
+    "rdfs:label": "Charles Egan Gallery",
+    "@type": [
+      "ArtGallery",
+      "Business"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn313173",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24537",
+          "rdfs:label": "art gallery",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn313174",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19085",
+          "rdfs:label": "business",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn313175",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn313176",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q30541",
+    "rdfs:label": "Galleria dell'Obelisco",
+    "@type": [
+      "ArtGallery",
+      "Business"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn313177",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24537",
+          "rdfs:label": "art gallery",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn313178",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19085",
+          "rdfs:label": "business",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn313179",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn313180",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28971",
+          "rdfs:label": "Rome (Italy)",
+          "@type": "City"
+        },
+        "streetAddress": [
+          {
+            "text": "Via Sistina 146",
+            "language": "it"
+          }
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q30294",
+            "rdfs:label": "1948 (Roma-New York Chapter)"
+          }
+        ],
+        "pageNumber": [
+          "46"
+        ]
+      }
+    ],
+    "foundedBy": [
+      {
+        "@id": "_:bn313181",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q30280",
+          "rdfs:label": "Gaspero Del Corso",
+          "@type": "Person"
+        },
+        "startTime": [
+          "+1946-11-00T00:00:00Z"
+        ],
+        "location": [
+          {
+            "@id": "semlab:Q28971",
+            "rdfs:label": "Rome (Italy)"
+          }
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q30294",
+            "rdfs:label": "1948 (Roma-New York Chapter)"
+          }
+        ],
+        "pageNumber": [
+          "46"
+        ]
+      },
+      {
+        "@id": "_:bn313182",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q30281",
+          "rdfs:label": "Irene Brin",
+          "@type": "Person"
+        },
+        "startTime": [
+          "+1946-11-00T00:00:00Z"
+        ],
+        "location": [
+          {
+            "@id": "semlab:Q28971",
+            "rdfs:label": "Rome (Italy)"
+          }
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q30294",
+            "rdfs:label": "1948 (Roma-New York Chapter)"
+          }
+        ],
+        "pageNumber": [
+          "46"
+        ]
       }
     ]
   }
