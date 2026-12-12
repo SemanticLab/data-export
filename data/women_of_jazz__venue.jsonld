@@ -1,11 +1,10 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23110",
-    "rdfs:label": "Chilhowee Park",
+    "@id": "semlab:Q23336",
+    "rdfs:label": "Club Bali",
     "@type": [
-      "Venue",
-      "Park"
+      "Venue"
     ],
     "instanceOf": [
       {
@@ -15,19 +14,23 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        }
-      },
+        },
+        "referenceUrl": [
+          "https://dcist.com/story/11/05/15/looking-back-club-bali/",
+          "https://www.setlist.fm/venue/club-bali-washington-dc-usa-33d58cd1.html"
+        ]
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn63075",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23077",
-          "rdfs:label": "park",
-          "@type": "Class"
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
         }
-      }
-    ],
-    "partOfProject": [
+      },
       {
         "@id": "_:bn63076",
         "@type": "RelEvent",
@@ -36,69 +39,60 @@
           "rdfs:label": "The International Sweethearts of Rhythm Project",
           "@type": "SemanticLabProject"
         }
-      },
+      }
+    ],
+    "location": [
       {
         "@id": "_:bn63077",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
+          "@id": "semlab:Q21572",
+          "rdfs:label": "Washington (D.C.)",
+          "@type": "City"
         }
       }
     ],
-    "location": [
+    "wikidataQid": [
+      {
+        "@value": "Q109500186"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23339",
+    "rdfs:label": "Madison Ballroom",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
       {
         "@id": "_:bn63078",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23056",
-          "rdfs:label": "Knoxville (Tenn.)",
-          "@type": "City"
-        }
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://books.google.com/books?id=K11GJ-xaEcoC&lpg=PA109&ots=ZaG7y8sFwA&dq=madison%20ballroom%20detroit&pg=PA109#v=onepage&q=madison%20ballroom%20detroit&f=false"
+        ]
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q5098917"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23113",
-    "rdfs:label": "Sterling Coliseum",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
+    "partOfProject": [
       {
         "@id": "_:bn63079",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.sterling-il.gov/DocumentCenter/View/99/Sterling-Coliseum-History-PDF"
-        ]
-      }
-    ],
-    "partOfProject": [
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
       {
         "@id": "_:bn63080",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63081",
-        "@type": "RelEvent",
-        "agentObj": {
           "@id": "semlab:Q20655",
           "rdfs:label": "The International Sweethearts of Rhythm Project",
           "@type": "SemanticLabProject"
@@ -107,31 +101,31 @@
     ],
     "location": [
       {
-        "@id": "_:bn63082",
+        "@id": "_:bn63081",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23112",
-          "rdfs:label": "Sterling (Ill.)",
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q108799816"
+        "@value": "Q108815409"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23116",
-    "rdfs:label": "The Nat",
+    "@id": "semlab:Q23401",
+    "rdfs:label": "McElroy's Ballroom",
     "@type": [
       "Venue"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63083",
+        "@id": "_:bn63082",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -139,13 +133,13 @@
           "@type": "Class"
         },
         "referenceUrl": [
-          "https://www.thenatroute66.com/history"
+          "http://www.ochcom.org/pdf/McElroy-Cole-Jazz.pdf"
         ]
       }
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63084",
+        "@id": "_:bn63083",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -154,7 +148,7 @@
         }
       },
       {
-        "@id": "_:bn63085",
+        "@id": "_:bn63084",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -165,41 +159,47 @@
     ],
     "location": [
       {
-        "@id": "_:bn63086",
+        "@id": "_:bn63085",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23115",
-          "rdfs:label": "Amarillo (Tex.)",
+          "@id": "semlab:Q21559",
+          "rdfs:label": "Portland (Or.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q107320637"
+        "@value": "Q108866971"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23121",
-    "rdfs:label": "Wigwam Casino",
+    "@id": "semlab:Q23403",
+    "rdfs:label": "Griffith Stadium",
     "@type": [
-      "Venue"
+      "Venue",
+      "SportsStadium"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63087",
+        "@id": "_:bn63086",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://noogatoday.6amcity.com/photos-a-walk-through-the-tadley-office-building-wigwam-club/",
-          "https://www.chattanoogan.com/2003/5/9/36255/What-Did-That-Building-Used-To-Be-The.aspx"
-        ]
+        }
+      },
+      {
+        "@id": "_:bn63087",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23292",
+          "rdfs:label": "sports stadium",
+          "@type": "Class"
+        }
       }
     ],
     "partOfProject": [
@@ -227,22 +227,22 @@
         "@id": "_:bn63090",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q22979",
-          "rdfs:label": "Chattanooga (Tenn.)",
+          "@id": "semlab:Q21572",
+          "rdfs:label": "Washington (D.C.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q108880167"
+        "@value": "Q5608924"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23125",
-    "rdfs:label": "Million Dollar Theatre",
+    "@id": "semlab:Q23405",
+    "rdfs:label": "Portland Civic Auditorium",
     "@type": [
       "Venue"
     ],
@@ -277,30 +277,29 @@
         }
       }
     ],
+    "wikidataQid": [
+      {
+        "@value": "Q6385671"
+      }
+    ],
     "location": [
       {
         "@id": "_:bn63094",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21539",
-          "rdfs:label": "Los Angeles (Calif.)",
+          "@id": "semlab:Q21559",
+          "rdfs:label": "Portland (Or.)",
           "@type": "City"
         }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q12061810"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23133",
-    "rdfs:label": "Planters Warehouse, No. 2",
+    "@id": "semlab:Q23423",
+    "rdfs:label": "Colonial Theatre",
     "@type": [
-      "Venue",
-      "Warehouse"
+      "Venue"
     ],
     "instanceOf": [
       {
@@ -310,26 +309,12 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.facebook.com/photo/?fbid=10217309246538190&set=pcb.751390868628805",
-          "https://newspapers.digitalnc.org/lccn/sn83004293/1953-06-18/ed-1/seq-14/#words=Mount+Planters+Rocky+warehouse",
-          "https://newspapers.digitalnc.org/lccn/sn78002169/1947-06-08/ed-1/seq-20/#words=Mount+Planters+Rocky+warehouse"
-        ]
-      },
-      {
-        "@id": "_:bn63096",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23078",
-          "rdfs:label": "warehouse",
-          "@type": "Class"
         }
       }
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63097",
+        "@id": "_:bn63096",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -338,7 +323,7 @@
         }
       },
       {
-        "@id": "_:bn63098",
+        "@id": "_:bn63097",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -349,29 +334,39 @@
     ],
     "location": [
       {
-        "@id": "_:bn63099",
+        "@id": "_:bn63098",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q22983",
-          "rdfs:label": "Rocky Mount (N.C.)",
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q109518092"
+        "@value": "Q42767614"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23138",
-    "rdfs:label": "Beardsley Dance Pavilion",
+    "@id": "semlab:Q23496",
+    "rdfs:label": "Desert Inn",
     "@type": [
+      "Hotel",
       "Venue"
     ],
     "instanceOf": [
+      {
+        "@id": "_:bn63099",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23497",
+          "rdfs:label": "hotel",
+          "@type": "Class"
+        }
+      },
       {
         "@id": "_:bn63100",
         "@type": "RelEvent",
@@ -381,7 +376,7 @@
           "@type": "Class"
         },
         "referenceUrl": [
-          "https://www.newspapers.com/clip/8433917/beardsley-ballroom/"
+          "https://cdnc.ucr.edu/cgi-bin/cdnc?a=d&d=DS19660823.2.2&e=-------en--20--1--txt-txIN--------1"
         ]
       }
     ],
@@ -405,27 +400,27 @@
         }
       }
     ],
+    "wikidataQid": [
+      {
+        "@value": "Q109644783"
+      }
+    ],
     "location": [
       {
         "@id": "_:bn63103",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23137",
-          "rdfs:label": "Bakersfield (Calif.)",
+          "@id": "semlab:Q23495",
+          "rdfs:label": "Palm Springs (Calif.)",
           "@type": "City"
         }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q109499997"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23143",
-    "rdfs:label": "Birmingham Theatre",
+    "@id": "semlab:Q25977",
+    "rdfs:label": "Packingtown Coliseum",
     "@type": [
       "Venue"
     ],
@@ -460,1579 +455,20 @@
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q41558070"
-      }
-    ],
     "location": [
       {
         "@id": "_:bn63107",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23074",
-          "rdfs:label": "Birmingham (Ala.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23146",
-    "rdfs:label": "Municipal Auditorium",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63108",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63109",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63110",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q98415559"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63111",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23145",
-          "rdfs:label": "Moberly (Mo.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23150",
-    "rdfs:label": "Odd Fellows Temple (Wilmington)",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63112",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://library.artstor.org/#/object/SS7729444_7729444_8342467_DELW"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63113",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63114",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63115",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23149",
-          "rdfs:label": "Wilmington (Del.)",
+          "@id": "semlab:Q23306",
+          "rdfs:label": "Oklahoma City (Okla.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q109500099"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23173",
-    "rdfs:label": "Bell Hosiery Mill",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63116",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://worldradiohistory.com/hd2/IDX-Business/Music/Billboard-Index/IDX/1943/Billboard%201943-02-06-OCR-Page-0026.pdf"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63117",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63118",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63119",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23172",
-          "rdfs:label": "Suffolk (Va.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108879182"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23175",
-    "rdfs:label": "Young Men's Business Club",
-    "@type": [
-      "Organization",
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63120",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn63121",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63122",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63123",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63124",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23172",
-          "rdfs:label": "Suffolk (Va.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23177",
-    "rdfs:label": "Birdsong Warehouse",
-    "@type": [
-      "Venue",
-      "Warehouse"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63125",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://virginiachronicle.com/?a=d&d=SNH19420728.1.6"
-        ]
-      },
-      {
-        "@id": "_:bn63126",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23078",
-          "rdfs:label": "warehouse",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.earlycountynews.com/articles/rotary-honors-birdsong-peanuts/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63127",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63128",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63129",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23172",
-          "rdfs:label": "Suffolk (Va.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q109518233"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23222",
-    "rdfs:label": "Elks Home",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63130",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://virginiachronicle.com/?a=d&d=SNH19290424.1.6"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63131",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63132",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63133",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23172",
-          "rdfs:label": "Suffolk (Va.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23226",
-    "rdfs:label": "Virginia Theatre",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63134",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63135",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63136",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63137",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23225",
-          "rdfs:label": "Roanoke (Va.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q43301766"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23231",
-    "rdfs:label": "Riverside Park Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63138",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.azmusichalloffame.org/inductees/riverside-park-ballroom/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63139",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63140",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63141",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21558",
-          "rdfs:label": "Phoenix (Ariz.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108800000"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23234",
-    "rdfs:label": "Twelve Horsemen's Civic Center",
-    "@type": [
-      "Venue",
-      "CivicCenter"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63142",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://chroniclingamerica.loc.gov/lccn/sn92063852/1943-11-06/ed-1/seq-7/"
-        ]
-      },
-      {
-        "@id": "_:bn63143",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23235",
-          "rdfs:label": "civic center",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://chroniclingamerica.loc.gov/lccn/sn92063852/1943-11-06/ed-1/seq-7/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63144",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63145",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63146",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "demographica": [
-      {
-        "@id": "_:bn63147",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q22999",
-          "rdfs:label": "Black-owned",
-          "@type": "Demographica"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108815390"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23237",
-    "rdfs:label": "Paradise Theatre",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63148",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q7100235"
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63149",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63150",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63151",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23240",
-    "rdfs:label": "Field House at Fort Huachuca",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63152",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63153",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63154",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63155",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23239",
-          "rdfs:label": "Fort Huachuca (Ariz.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q1327004"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23245",
-    "rdfs:label": "Black and Tan Club",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63156",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63157",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63158",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q880004"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63159",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21564",
-          "rdfs:label": "Seattle (Wash.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "demographica": [
-      {
-        "@id": "_:bn63160",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q22999",
-          "rdfs:label": "Black-owned",
-          "@type": "Demographica"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23247",
-    "rdfs:label": "Forest Club",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63161",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://biography.jrank.org/pages/2944/Wilson-Sunnie.html"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63162",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63163",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63164",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108816009"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23249",
-    "rdfs:label": "Rockland Palace",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63165",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://floridaculturalresources.fiu.edu/2019/04/10/black-archives/",
-          "http://www.theblackarchives.org/archon/index.php?p=digitallibrary/digitalcontent&id=225",
-          "http://www.theblackarchives.org/archon/index.php?p=digitallibrary/digitalcontent&id=58"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63166",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63167",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63168",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21541",
-          "rdfs:label": "Miami (Fla.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108806237"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23253",
-    "rdfs:label": "Graystone Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63169",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63170",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63171",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q17511736"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63172",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23256",
-    "rdfs:label": "Jackson USO Club",
-    "@type": [
-      "Venue",
-      "UsoCenter"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63173",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://chroniclingamerica.loc.gov/lccn/sn87065258/1942-09-26/ed-1/seq-4/"
-        ]
-      },
-      {
-        "@id": "_:bn63174",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23257",
-          "rdfs:label": "USO center",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.jacksonfreepress.com/news/2011/sep/14/the-past-lives-on/",
-          "https://chroniclingamerica.loc.gov/lccn/sn87065258/1942-09-26/ed-1/seq-4/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63175",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63176",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63177",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23255",
-          "rdfs:label": "Jackson (Miss.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q109517769"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23268",
-    "rdfs:label": "New Britain State Armory",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63178",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://historicbuildingsct.com/new-britain-armory-1886/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63179",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63180",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63181",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23267",
-          "rdfs:label": "New Britain (Conn.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108806329"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23283",
-    "rdfs:label": "Club El-Sino",
-    "partOfProject": [
-      {
-        "@id": "_:bn63182",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63183",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63184",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63185",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q109500147"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23289",
-    "rdfs:label": "Regal Theatre",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63186",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://en.wikipedia.org/wiki/Regal_Theater,_Chicago"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63187",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63188",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63189",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21523",
-          "rdfs:label": "Chicago (Ill.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q7307925"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23291",
-    "rdfs:label": "Victory Field",
-    "@type": [
-      "Venue",
-      "SportsStadium"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63190",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn63191",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23292",
-          "rdfs:label": "sports stadium",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63192",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63193",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q5001417"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63194",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23290",
-          "rdfs:label": "Indianapolis (Ind.)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23294",
-    "rdfs:label": "Coliseum (Dayton, Ohio)",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63195",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.ohiohistory.org/OHC/media/OHC-Media/Documents/rp-113.pdf",
-          "https://www.ohiohistory.org/OHC/media/OHC-Media/Documents/SHPO/OhioModern/RecreationEntertainment/MOT0519960.pdf"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63196",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63197",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63198",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23293",
-          "rdfs:label": "Dayton (Ohio)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108799893"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23298",
-    "rdfs:label": "Top Hat Club",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63199",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "http://sweetauburn.us/peacock.htm"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63200",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63201",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63202",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21516",
-          "rdfs:label": "Atlanta (Ga.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108867012"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23300",
-    "rdfs:label": "Colored Skating Rink",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63203",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "http://digital.livingblues.com/publication/?i=325849&p=55"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63204",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63205",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63206",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23255",
-          "rdfs:label": "Jackson (Miss.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108916244"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23302",
-    "rdfs:label": "Seattle Civic Auditorium",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63207",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "http://pcad.lib.washington.edu/building/5248/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63208",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63209",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63210",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21564",
-          "rdfs:label": "Seattle (Wash.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108916051"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23313",
-    "rdfs:label": "Dreamland Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63211",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://northomahahistory.com/2019/11/04/a-history-of-the-jewell-building-and-dreamland-ballroom/",
-          "https://historyharvest.unl.edu/collections/show/2",
-          "https://www.nebraskahistory.org/histpres/nebraska/douglas/DO09-Jewell-Bldg.PDF"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63212",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63213",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63214",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23312",
-          "rdfs:label": "Omaha (Neb.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108800228"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23323",
-    "rdfs:label": "White City Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63215",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "http://livinghistoryofillinois.com/pdf_files/White%20City%20Amusement%20Park%20-%20Ballroom.pdf",
-          "https://jazzagechicago.wordpress.com/white-city/"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63216",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63217",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63218",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21523",
-          "rdfs:label": "Chicago (Ill.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108916193"
+        "@value": "Q119312868"
       }
     ]
   },
@@ -2042,7 +478,7 @@
     "rdfs:label": "Apollo Theater",
     "partOfProject": [
       {
-        "@id": "_:bn63219",
+        "@id": "_:bn63108",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18807",
@@ -2051,7 +487,7 @@
         }
       },
       {
-        "@id": "_:bn63220",
+        "@id": "_:bn63109",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2071,7 +507,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63221",
+        "@id": "_:bn63110",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2080,7 +516,7 @@
         }
       },
       {
-        "@id": "_:bn63222",
+        "@id": "_:bn63111",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q18806",
@@ -2091,7 +527,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63223",
+        "@id": "_:bn63112",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -2100,7 +536,7 @@
         }
       },
       {
-        "@id": "_:bn63224",
+        "@id": "_:bn63113",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24528",
@@ -2168,7 +604,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63225",
+        "@id": "_:bn63114",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2183,7 +619,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63226",
+        "@id": "_:bn63115",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22979",
@@ -2194,7 +630,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63227",
+        "@id": "_:bn63116",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2203,7 +639,7 @@
         }
       },
       {
-        "@id": "_:bn63228",
+        "@id": "_:bn63117",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2228,7 +664,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63229",
+        "@id": "_:bn63118",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2240,7 +676,7 @@
         ]
       },
       {
-        "@id": "_:bn63230",
+        "@id": "_:bn63119",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23078",
@@ -2251,7 +687,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63231",
+        "@id": "_:bn63120",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2260,7 +696,7 @@
         }
       },
       {
-        "@id": "_:bn63232",
+        "@id": "_:bn63121",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2271,7 +707,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63233",
+        "@id": "_:bn63122",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22983",
@@ -2295,7 +731,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63234",
+        "@id": "_:bn63123",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2309,7 +745,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63235",
+        "@id": "_:bn63124",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22993",
@@ -2320,7 +756,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63236",
+        "@id": "_:bn63125",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2329,7 +765,7 @@
         }
       },
       {
-        "@id": "_:bn63237",
+        "@id": "_:bn63126",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2353,7 +789,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63238",
+        "@id": "_:bn63127",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2367,7 +803,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63239",
+        "@id": "_:bn63128",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2376,7 +812,7 @@
         }
       },
       {
-        "@id": "_:bn63240",
+        "@id": "_:bn63129",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2387,7 +823,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63241",
+        "@id": "_:bn63130",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22979",
@@ -2398,7 +834,7 @@
     ],
     "demographica": [
       {
-        "@id": "_:bn63242",
+        "@id": "_:bn63131",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q22999",
@@ -2428,7 +864,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63243",
+        "@id": "_:bn63132",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2444,7 +880,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63244",
+        "@id": "_:bn63133",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23002",
@@ -2455,7 +891,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63245",
+        "@id": "_:bn63134",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2464,7 +900,7 @@
         }
       },
       {
-        "@id": "_:bn63246",
+        "@id": "_:bn63135",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2489,7 +925,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63247",
+        "@id": "_:bn63136",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2498,7 +934,7 @@
         }
       },
       {
-        "@id": "_:bn63248",
+        "@id": "_:bn63137",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23077",
@@ -2509,7 +945,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63249",
+        "@id": "_:bn63138",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2518,7 +954,7 @@
         }
       },
       {
-        "@id": "_:bn63250",
+        "@id": "_:bn63139",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2529,7 +965,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63251",
+        "@id": "_:bn63140",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23053",
@@ -2553,7 +989,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63252",
+        "@id": "_:bn63141",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2567,7 +1003,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63253",
+        "@id": "_:bn63142",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2576,7 +1012,7 @@
         }
       },
       {
-        "@id": "_:bn63254",
+        "@id": "_:bn63143",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2587,7 +1023,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn63255",
+        "@id": "_:bn63144",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23056",
@@ -2611,7 +1047,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63256",
+        "@id": "_:bn63145",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2621,6 +1057,1555 @@
         "referenceUrl": [
           "https://baseballinnashville.com/2020/03/100th-anniversary-celebration-negro-league-baseball-in-nashville/"
         ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63146",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63147",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63148",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21549",
+          "rdfs:label": "Nashville (Tenn.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108866947"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23070",
+    "rdfs:label": "Savoy Dance Hall",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63149",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://bloximages.newyork1.vip.townnews.com/hannapub.com/content/tncms/assets/v3/editorial/0/fa/0fab1fea-d45b-11eb-8edc-fb5af5cb2c89/60d38ea68e9af.pdf.pdf"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63150",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63151",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63152",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23071",
+          "rdfs:label": "Monroe (La.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108815991"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23075",
+    "rdfs:label": "City Auditorium",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63153",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.newspapers.com/article/85729026/city-auditorium-birmingham-al/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63154",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63155",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63156",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23074",
+          "rdfs:label": "Birmingham (Ala.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q4950473"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23080",
+    "rdfs:label": "City Armory (Danville, VA)",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63157",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://books.google.com/books?id=bVl1icwtlxsC&lpg=PA49&ots=wT3grpVyiY&dq=%22city%20armory%22%20danville&pg=PA49#v=onepage&q=%22city%20armory%22%20danville&f=false",
+          "https://oldwestendva.com/blog/j-bryant-heard/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63158",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63159",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63160",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23079",
+          "rdfs:label": "Danville (Va.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23083",
+    "rdfs:label": "McCook Auditorium",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63161",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63162",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63163",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63164",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23082",
+          "rdfs:label": "McCook (Neb.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q106627194"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23090",
+    "rdfs:label": "Chestnut Street Hall",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63165",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://en.wikipedia.org/wiki/Harrisburg%2C_Pennsylvania"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63166",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63167",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63168",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23089",
+          "rdfs:label": "Harrisburg (Pa.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109499861"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23094",
+    "rdfs:label": "Coconut Grove",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63169",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.setlist.fm/venue/terrace-ballroom-salt-lake-city-ut-usa-7bd602b0.html"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63170",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63171",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63172",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23093",
+          "rdfs:label": "Salt Lake City (Utah)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108867012"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23096",
+    "rdfs:label": "Lincoln Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63173",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63174",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63175",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q6551043"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63176",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21539",
+          "rdfs:label": "Los Angeles (Calif.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23108",
+    "rdfs:label": "WBTM Radiotorium",
+    "@type": [
+      "Venue",
+      "RadioStation"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63177",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn63178",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23422",
+          "rdfs:label": "radio station",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63179",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63180",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63181",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23079",
+          "rdfs:label": "Danville (Va.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q1767044"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23110",
+    "rdfs:label": "Chilhowee Park",
+    "@type": [
+      "Venue",
+      "Park"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63182",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn63183",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23077",
+          "rdfs:label": "park",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63184",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63185",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63186",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23056",
+          "rdfs:label": "Knoxville (Tenn.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q5098917"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23113",
+    "rdfs:label": "Sterling Coliseum",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63187",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.sterling-il.gov/DocumentCenter/View/99/Sterling-Coliseum-History-PDF"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63188",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63189",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63190",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23112",
+          "rdfs:label": "Sterling (Ill.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108799816"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23116",
+    "rdfs:label": "The Nat",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63191",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.thenatroute66.com/history"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63192",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63193",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63194",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23115",
+          "rdfs:label": "Amarillo (Tex.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q107320637"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23121",
+    "rdfs:label": "Wigwam Casino",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63195",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://noogatoday.6amcity.com/photos-a-walk-through-the-tadley-office-building-wigwam-club/",
+          "https://www.chattanoogan.com/2003/5/9/36255/What-Did-That-Building-Used-To-Be-The.aspx"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63196",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63197",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63198",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q22979",
+          "rdfs:label": "Chattanooga (Tenn.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108880167"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23125",
+    "rdfs:label": "Million Dollar Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63199",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63200",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63201",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63202",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21539",
+          "rdfs:label": "Los Angeles (Calif.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q12061810"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23133",
+    "rdfs:label": "Planters Warehouse, No. 2",
+    "@type": [
+      "Venue",
+      "Warehouse"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63203",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.facebook.com/photo/?fbid=10217309246538190&set=pcb.751390868628805",
+          "https://newspapers.digitalnc.org/lccn/sn83004293/1953-06-18/ed-1/seq-14/#words=Mount+Planters+Rocky+warehouse",
+          "https://newspapers.digitalnc.org/lccn/sn78002169/1947-06-08/ed-1/seq-20/#words=Mount+Planters+Rocky+warehouse"
+        ]
+      },
+      {
+        "@id": "_:bn63204",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23078",
+          "rdfs:label": "warehouse",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63205",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63206",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63207",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q22983",
+          "rdfs:label": "Rocky Mount (N.C.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109518092"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23138",
+    "rdfs:label": "Beardsley Dance Pavilion",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63208",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.newspapers.com/clip/8433917/beardsley-ballroom/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63209",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63210",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63211",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23137",
+          "rdfs:label": "Bakersfield (Calif.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109499997"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23143",
+    "rdfs:label": "Birmingham Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63212",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63213",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63214",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q41558070"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63215",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23074",
+          "rdfs:label": "Birmingham (Ala.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23146",
+    "rdfs:label": "Municipal Auditorium",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63216",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63217",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63218",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q98415559"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63219",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23145",
+          "rdfs:label": "Moberly (Mo.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23150",
+    "rdfs:label": "Odd Fellows Temple (Wilmington)",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63220",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://library.artstor.org/#/object/SS7729444_7729444_8342467_DELW"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63221",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63222",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63223",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23149",
+          "rdfs:label": "Wilmington (Del.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109500099"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23173",
+    "rdfs:label": "Bell Hosiery Mill",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63224",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://worldradiohistory.com/hd2/IDX-Business/Music/Billboard-Index/IDX/1943/Billboard%201943-02-06-OCR-Page-0026.pdf"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63225",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63226",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63227",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23172",
+          "rdfs:label": "Suffolk (Va.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108879182"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23175",
+    "rdfs:label": "Young Men's Business Club",
+    "@type": [
+      "Organization",
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63228",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn63229",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63230",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63231",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63232",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23172",
+          "rdfs:label": "Suffolk (Va.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23177",
+    "rdfs:label": "Birdsong Warehouse",
+    "@type": [
+      "Venue",
+      "Warehouse"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63233",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://virginiachronicle.com/?a=d&d=SNH19420728.1.6"
+        ]
+      },
+      {
+        "@id": "_:bn63234",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23078",
+          "rdfs:label": "warehouse",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.earlycountynews.com/articles/rotary-honors-birdsong-peanuts/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63235",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63236",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63237",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23172",
+          "rdfs:label": "Suffolk (Va.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109518233"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23222",
+    "rdfs:label": "Elks Home",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63238",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://virginiachronicle.com/?a=d&d=SNH19290424.1.6"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63239",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63240",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63241",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23172",
+          "rdfs:label": "Suffolk (Va.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23226",
+    "rdfs:label": "Virginia Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63242",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63243",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63244",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63245",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23225",
+          "rdfs:label": "Roanoke (Va.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q43301766"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23231",
+    "rdfs:label": "Riverside Park Ballroom",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63246",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.azmusichalloffame.org/inductees/riverside-park-ballroom/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63247",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63248",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63249",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21558",
+          "rdfs:label": "Phoenix (Ariz.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108800000"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23234",
+    "rdfs:label": "Twelve Horsemen's Civic Center",
+    "@type": [
+      "Venue",
+      "CivicCenter"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63250",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://chroniclingamerica.loc.gov/lccn/sn92063852/1943-11-06/ed-1/seq-7/"
+        ]
+      },
+      {
+        "@id": "_:bn63251",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23235",
+          "rdfs:label": "civic center",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://chroniclingamerica.loc.gov/lccn/sn92063852/1943-11-06/ed-1/seq-7/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63252",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63253",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63254",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
+          "@type": "City"
+        }
+      }
+    ],
+    "demographica": [
+      {
+        "@id": "_:bn63255",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q22999",
+          "rdfs:label": "Black-owned",
+          "@type": "Demographica"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108815390"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23237",
+    "rdfs:label": "Paradise Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63256",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q7100235"
       }
     ],
     "partOfProject": [
@@ -2648,22 +2633,17 @@
         "@id": "_:bn63259",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21549",
-          "rdfs:label": "Nashville (Tenn.)",
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
           "@type": "City"
         }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108866947"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23070",
-    "rdfs:label": "Savoy Dance Hall",
+    "@id": "semlab:Q23240",
+    "rdfs:label": "Field House at Fort Huachuca",
     "@type": [
       "Venue"
     ],
@@ -2675,10 +2655,7 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://bloximages.newyork1.vip.townnews.com/hannapub.com/content/tncms/assets/v3/editorial/0/fa/0fab1fea-d45b-11eb-8edc-fb5af5cb2c89/60d38ea68e9af.pdf.pdf"
-        ]
+        }
       }
     ],
     "partOfProject": [
@@ -2706,22 +2683,22 @@
         "@id": "_:bn63263",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23071",
-          "rdfs:label": "Monroe (La.)",
+          "@id": "semlab:Q23239",
+          "rdfs:label": "Fort Huachuca (Ariz.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q108815991"
+        "@value": "Q1327004"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23075",
-    "rdfs:label": "City Auditorium",
+    "@id": "semlab:Q23245",
+    "rdfs:label": "Black and Tan Club",
     "@type": [
       "Venue"
     ],
@@ -2733,10 +2710,7 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://www.newspapers.com/article/85729026/city-auditorium-birmingham-al/"
-        ]
+        }
       }
     ],
     "partOfProject": [
@@ -2759,109 +2733,129 @@
         }
       }
     ],
+    "wikidataQid": [
+      {
+        "@value": "Q880004"
+      }
+    ],
     "location": [
       {
         "@id": "_:bn63267",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23074",
-          "rdfs:label": "Birmingham (Ala.)",
+          "@id": "semlab:Q21564",
+          "rdfs:label": "Seattle (Wash.)",
           "@type": "City"
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q4950473"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23080",
-    "rdfs:label": "City Armory (Danville, VA)",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
+    "demographica": [
       {
         "@id": "_:bn63268",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://books.google.com/books?id=bVl1icwtlxsC&lpg=PA49&ots=wT3grpVyiY&dq=%22city%20armory%22%20danville&pg=PA49#v=onepage&q=%22city%20armory%22%20danville&f=false",
-          "https://oldwestendva.com/blog/j-bryant-heard/"
-        ]
+          "@id": "semlab:Q22999",
+          "rdfs:label": "Black-owned",
+          "@type": "Demographica"
+        }
       }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23247",
+    "rdfs:label": "Forest Club",
+    "@type": [
+      "Venue"
     ],
-    "partOfProject": [
+    "instanceOf": [
       {
         "@id": "_:bn63269",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://biography.jrank.org/pages/2944/Wilson-Sunnie.html"
+        ]
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn63270",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
           "@type": "SemanticLabProject"
         }
-      }
-    ],
-    "location": [
+      },
       {
         "@id": "_:bn63271",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23079",
-          "rdfs:label": "Danville (Va.)",
-          "@type": "City"
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
         }
       }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23083",
-    "rdfs:label": "McCook Auditorium",
-    "@type": [
-      "Venue"
     ],
-    "instanceOf": [
+    "location": [
       {
         "@id": "_:bn63272",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
+          "@type": "City"
         }
       }
     ],
-    "partOfProject": [
+    "wikidataQid": [
+      {
+        "@value": "Q108816009"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23249",
+    "rdfs:label": "Rockland Palace",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
       {
         "@id": "_:bn63273",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://floridaculturalresources.fiu.edu/2019/04/10/black-archives/",
+          "http://www.theblackarchives.org/archon/index.php?p=digitallibrary/digitalcontent&id=225",
+          "http://www.theblackarchives.org/archon/index.php?p=digitallibrary/digitalcontent&id=58"
+        ]
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn63274",
         "@type": "RelEvent",
         "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63275",
+        "@type": "RelEvent",
+        "agentObj": {
           "@id": "semlab:Q20655",
           "rdfs:label": "The International Sweethearts of Rhythm Project",
           "@type": "SemanticLabProject"
@@ -2870,45 +2864,42 @@
     ],
     "location": [
       {
-        "@id": "_:bn63275",
+        "@id": "_:bn63276",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23082",
-          "rdfs:label": "McCook (Neb.)",
+          "@id": "semlab:Q21541",
+          "rdfs:label": "Miami (Fla.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q106627194"
+        "@value": "Q108806237"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23090",
-    "rdfs:label": "Chestnut Street Hall",
+    "@id": "semlab:Q23253",
+    "rdfs:label": "Graystone Ballroom",
     "@type": [
       "Venue"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63276",
+        "@id": "_:bn63277",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://en.wikipedia.org/wiki/Harrisburg%2C_Pennsylvania"
-        ]
+        }
       }
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63277",
+        "@id": "_:bn63278",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -2917,7 +2908,7 @@
         }
       },
       {
-        "@id": "_:bn63278",
+        "@id": "_:bn63279",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -2926,33 +2917,34 @@
         }
       }
     ],
-    "location": [
-      {
-        "@id": "_:bn63279",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23089",
-          "rdfs:label": "Harrisburg (Pa.)",
-          "@type": "City"
-        }
-      }
-    ],
     "wikidataQid": [
       {
-        "@value": "Q109499861"
+        "@value": "Q17511736"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63280",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
+          "@type": "City"
+        }
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23094",
-    "rdfs:label": "Coconut Grove",
+    "@id": "semlab:Q23256",
+    "rdfs:label": "Jackson USO Club",
     "@type": [
-      "Venue"
+      "Venue",
+      "UsoCenter"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63280",
+        "@id": "_:bn63281",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -2960,68 +2952,26 @@
           "@type": "Class"
         },
         "referenceUrl": [
-          "https://www.setlist.fm/venue/terrace-ballroom-salt-lake-city-ut-usa-7bd602b0.html"
+          "https://chroniclingamerica.loc.gov/lccn/sn87065258/1942-09-26/ed-1/seq-4/"
         ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63281",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
       },
       {
         "@id": "_:bn63282",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63283",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23093",
-          "rdfs:label": "Salt Lake City (Utah)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108867012"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23096",
-    "rdfs:label": "Lincoln Theatre",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63284",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
+          "@id": "semlab:Q23257",
+          "rdfs:label": "USO center",
           "@type": "Class"
-        }
+        },
+        "referenceUrl": [
+          "https://www.jacksonfreepress.com/news/2011/sep/14/the-past-lives-on/",
+          "https://chroniclingamerica.loc.gov/lccn/sn87065258/1942-09-26/ed-1/seq-4/"
+        ]
       }
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63285",
+        "@id": "_:bn63283",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -3030,7 +2980,7 @@
         }
       },
       {
-        "@id": "_:bn63286",
+        "@id": "_:bn63284",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -3039,51 +2989,85 @@
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q6551043"
-      }
-    ],
     "location": [
       {
-        "@id": "_:bn63287",
+        "@id": "_:bn63285",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21539",
-          "rdfs:label": "Los Angeles (Calif.)",
+          "@id": "semlab:Q23255",
+          "rdfs:label": "Jackson (Miss.)",
           "@type": "City"
         }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q109517769"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23108",
-    "rdfs:label": "WBTM Radiotorium",
+    "@id": "semlab:Q23268",
+    "rdfs:label": "New Britain State Armory",
     "@type": [
-      "Venue",
-      "RadioStation"
+      "Venue"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63288",
+        "@id": "_:bn63286",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://historicbuildingsct.com/new-britain-armory-1886/"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63287",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
         }
       },
+      {
+        "@id": "_:bn63288",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
       {
         "@id": "_:bn63289",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23422",
-          "rdfs:label": "radio station",
-          "@type": "Class"
+          "@id": "semlab:Q23267",
+          "rdfs:label": "New Britain (Conn.)",
+          "@type": "City"
         }
       }
     ],
+    "wikidataQid": [
+      {
+        "@value": "Q108806329"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23283",
+    "rdfs:label": "Club El-Sino",
     "partOfProject": [
       {
         "@id": "_:bn63290",
@@ -3109,22 +3093,12 @@
         "@id": "_:bn63292",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23079",
-          "rdfs:label": "Danville (Va.)",
+          "@id": "semlab:Q23233",
+          "rdfs:label": "Detroit (Mich.)",
           "@type": "City"
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q1767044"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23336",
-    "rdfs:label": "Club Bali",
     "@type": [
       "Venue"
     ],
@@ -3136,177 +3110,84 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://dcist.com/story/11/05/15/looking-back-club-bali/",
-          "https://www.setlist.fm/venue/club-bali-washington-dc-usa-33d58cd1.html"
-        ]
+        }
       }
     ],
-    "partOfProject": [
+    "wikidataQid": [
+      {
+        "@value": "Q109500147"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23289",
+    "rdfs:label": "Regal Theatre",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
       {
         "@id": "_:bn63294",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://en.wikipedia.org/wiki/Regal_Theater,_Chicago"
+        ]
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn63295",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
           "@type": "SemanticLabProject"
         }
-      }
-    ],
-    "location": [
+      },
       {
         "@id": "_:bn63296",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21572",
-          "rdfs:label": "Washington (D.C.)",
-          "@type": "City"
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q109500186"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23339",
-    "rdfs:label": "Madison Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
+    "location": [
       {
         "@id": "_:bn63297",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "https://books.google.com/books?id=K11GJ-xaEcoC&lpg=PA109&ots=ZaG7y8sFwA&dq=madison%20ballroom%20detroit&pg=PA109#v=onepage&q=madison%20ballroom%20detroit&f=false"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63298",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63299",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63300",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
+          "@id": "semlab:Q21523",
+          "rdfs:label": "Chicago (Ill.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q108815409"
+        "@value": "Q7307925"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23401",
-    "rdfs:label": "McElroy's Ballroom",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn63301",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        },
-        "referenceUrl": [
-          "http://www.ochcom.org/pdf/McElroy-Cole-Jazz.pdf"
-        ]
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn63302",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20613",
-          "rdfs:label": "Women of Jazz",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn63303",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn63304",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21559",
-          "rdfs:label": "Portland (Or.)",
-          "@type": "City"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q108866971"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23403",
-    "rdfs:label": "Griffith Stadium",
+    "@id": "semlab:Q23291",
+    "rdfs:label": "Victory Field",
     "@type": [
       "Venue",
       "SportsStadium"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63305",
+        "@id": "_:bn63298",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
@@ -3315,7 +3196,7 @@
         }
       },
       {
-        "@id": "_:bn63306",
+        "@id": "_:bn63299",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23292",
@@ -3326,7 +3207,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63307",
+        "@id": "_:bn63300",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -3334,63 +3215,183 @@
           "@type": "SemanticLabProject"
         }
       },
+      {
+        "@id": "_:bn63301",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q5001417"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63302",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23290",
+          "rdfs:label": "Indianapolis (Ind.)",
+          "@type": "City"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23294",
+    "rdfs:label": "Coliseum (Dayton, Ohio)",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63303",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "https://www.ohiohistory.org/OHC/media/OHC-Media/Documents/rp-113.pdf",
+          "https://www.ohiohistory.org/OHC/media/OHC-Media/Documents/SHPO/OhioModern/RecreationEntertainment/MOT0519960.pdf"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63304",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn63305",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn63306",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q23293",
+          "rdfs:label": "Dayton (Ohio)",
+          "@type": "City"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108799893"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23298",
+    "rdfs:label": "Top Hat Club",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn63307",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "http://sweetauburn.us/peacock.htm"
+        ]
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn63308",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20655",
-          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@id": "semlab:Q20613",
+          "rdfs:label": "Women of Jazz",
           "@type": "SemanticLabProject"
         }
-      }
-    ],
-    "location": [
+      },
       {
         "@id": "_:bn63309",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21572",
-          "rdfs:label": "Washington (D.C.)",
-          "@type": "City"
+          "@id": "semlab:Q20655",
+          "rdfs:label": "The International Sweethearts of Rhythm Project",
+          "@type": "SemanticLabProject"
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q5608924"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23405",
-    "rdfs:label": "Portland Civic Auditorium",
-    "@type": [
-      "Venue"
-    ],
-    "instanceOf": [
+    "location": [
       {
         "@id": "_:bn63310",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
+          "@id": "semlab:Q21516",
+          "rdfs:label": "Atlanta (Ga.)",
+          "@type": "City"
         }
       }
     ],
-    "partOfProject": [
+    "wikidataQid": [
+      {
+        "@value": "Q108867012"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q23300",
+    "rdfs:label": "Colored Skating Rink",
+    "@type": [
+      "Venue"
+    ],
+    "instanceOf": [
       {
         "@id": "_:bn63311",
         "@type": "RelEvent",
         "agentObj": {
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        },
+        "referenceUrl": [
+          "http://digital.livingblues.com/publication/?i=325849&p=55"
+        ]
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn63312",
+        "@type": "RelEvent",
+        "agentObj": {
           "@id": "semlab:Q20613",
           "rdfs:label": "Women of Jazz",
           "@type": "SemanticLabProject"
         }
       },
       {
-        "@id": "_:bn63312",
+        "@id": "_:bn63313",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -3399,44 +3400,47 @@
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q6385671"
-      }
-    ],
     "location": [
       {
-        "@id": "_:bn63313",
+        "@id": "_:bn63314",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21559",
-          "rdfs:label": "Portland (Or.)",
+          "@id": "semlab:Q23255",
+          "rdfs:label": "Jackson (Miss.)",
           "@type": "City"
         }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108916244"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23423",
-    "rdfs:label": "Colonial Theatre",
+    "@id": "semlab:Q23302",
+    "rdfs:label": "Seattle Civic Auditorium",
     "@type": [
       "Venue"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn63314",
+        "@id": "_:bn63315",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        }
+        },
+        "referenceUrl": [
+          "http://pcad.lib.washington.edu/building/5248/"
+        ]
       }
     ],
     "partOfProject": [
       {
-        "@id": "_:bn63315",
+        "@id": "_:bn63316",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20613",
@@ -3445,7 +3449,7 @@
         }
       },
       {
-        "@id": "_:bn63316",
+        "@id": "_:bn63317",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20655",
@@ -3456,39 +3460,29 @@
     ],
     "location": [
       {
-        "@id": "_:bn63317",
+        "@id": "_:bn63318",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23233",
-          "rdfs:label": "Detroit (Mich.)",
+          "@id": "semlab:Q21564",
+          "rdfs:label": "Seattle (Wash.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q42767614"
+        "@value": "Q108916051"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q23496",
-    "rdfs:label": "Desert Inn",
+    "@id": "semlab:Q23313",
+    "rdfs:label": "Dreamland Ballroom",
     "@type": [
-      "Hotel",
       "Venue"
     ],
     "instanceOf": [
-      {
-        "@id": "_:bn63318",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23497",
-          "rdfs:label": "hotel",
-          "@type": "Class"
-        }
-      },
       {
         "@id": "_:bn63319",
         "@type": "RelEvent",
@@ -3498,7 +3492,9 @@
           "@type": "Class"
         },
         "referenceUrl": [
-          "https://cdnc.ucr.edu/cgi-bin/cdnc?a=d&d=DS19660823.2.2&e=-------en--20--1--txt-txIN--------1"
+          "https://northomahahistory.com/2019/11/04/a-history-of-the-jewell-building-and-dreamland-ballroom/",
+          "https://historyharvest.unl.edu/collections/show/2",
+          "https://www.nebraskahistory.org/histpres/nebraska/douglas/DO09-Jewell-Bldg.PDF"
         ]
       }
     ],
@@ -3522,27 +3518,27 @@
         }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q109644783"
-      }
-    ],
     "location": [
       {
         "@id": "_:bn63322",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23495",
-          "rdfs:label": "Palm Springs (Calif.)",
+          "@id": "semlab:Q23312",
+          "rdfs:label": "Omaha (Neb.)",
           "@type": "City"
         }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q108800228"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25977",
-    "rdfs:label": "Packingtown Coliseum",
+    "@id": "semlab:Q23323",
+    "rdfs:label": "White City Ballroom",
     "@type": [
       "Venue"
     ],
@@ -3554,7 +3550,11 @@
           "@id": "semlab:Q19072",
           "rdfs:label": "venue",
           "@type": "Class"
-        }
+        },
+        "referenceUrl": [
+          "http://livinghistoryofillinois.com/pdf_files/White%20City%20Amusement%20Park%20-%20Ballroom.pdf",
+          "https://jazzagechicago.wordpress.com/white-city/"
+        ]
       }
     ],
     "partOfProject": [
@@ -3582,15 +3582,15 @@
         "@id": "_:bn63326",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23306",
-          "rdfs:label": "Oklahoma City (Okla.)",
+          "@id": "semlab:Q21523",
+          "rdfs:label": "Chicago (Ill.)",
           "@type": "City"
         }
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q119312868"
+        "@value": "Q108916193"
       }
     ]
   }
