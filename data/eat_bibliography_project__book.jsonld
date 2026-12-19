@@ -1,122 +1,8 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39659",
-    "rdfs:label": "Mind and Body",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253030",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253031",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253032",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253033",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q35441",
-          "rdfs:label": "Stephen Black",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40602",
-            "rdfs:label": "Block 2 of Nature Boy",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40186/2.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39724",
-    "rdfs:label": "Nathaniel Hawthorne in His Times",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253034",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253035",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253036",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253037",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37069",
-          "rdfs:label": "James R. Mellow",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41174",
-            "rdfs:label": "Block 2 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/2.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39763",
-    "rdfs:label": "Walden",
+    "@id": "semlab:Q35198",
+    "rdfs:label": "A Day with Picasso",
     "@type": [
       "Book"
     ],
@@ -151,22 +37,113 @@
         }
       }
     ],
-    "wikidataQid": [
+    "author": [
       {
-        "@value": "Q863534"
+        "@id": "_:bn253041",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19180",
+          "rdfs:label": "Billy Kl\u00fcver",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41266",
+            "rdfs:label": "Block 1 of Picture this: A day in the life of the young Picasso",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39863/1.txt"
+          },
+          {
+            "@id": "semlab:Q41823",
+            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
+          },
+          {
+            "@id": "semlab:Q44160",
+            "rdfs:label": "Block 39 of Oral history interview with Julie B. Martin, 2018",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/39.txt"
+          },
+          {
+            "@id": "semlab:Q44182",
+            "rdfs:label": "Block 61 of Oral history interview with Julie B. Martin, 2018",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/61.txt"
+          }
+        ]
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1997-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "mainSubject": [
+      {
+        "@id": "_:bn253042",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19498",
+          "rdfs:label": "Pablo Picasso",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41266",
+            "rdfs:label": "Block 1 of Picture this: A day in the life of the young Picasso",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39863/1.txt"
+          },
+          {
+            "@id": "semlab:Q41823",
+            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
+          },
+          {
+            "@id": "semlab:Q44160",
+            "rdfs:label": "Block 39 of Oral history interview with Julie B. Martin, 2018",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/39.txt"
+          },
+          {
+            "@id": "semlab:Q44182",
+            "rdfs:label": "Block 61 of Oral history interview with Julie B. Martin, 2018",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/61.txt"
+          }
+        ]
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253043",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19423",
+          "rdfs:label": "MIT Press",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41823",
+            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
+          }
+        ]
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39766",
-    "rdfs:label": "Off the Wall: Robert Rauschenberg and the Art World of Our Time",
+    "@id": "semlab:Q35237",
+    "rdfs:label": "Experiment in Totality",
     "@type": [
       "Book"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253041",
+        "@id": "_:bn253044",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -177,7 +154,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253042",
+        "@id": "_:bn253045",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -186,7 +163,7 @@
         }
       },
       {
-        "@id": "_:bn253043",
+        "@id": "_:bn253046",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -195,71 +172,38 @@
         }
       }
     ],
-    "publisher": [
+    "author": [
       {
-        "@id": "_:bn253044",
+        "@id": "_:bn253047",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q34136",
-          "rdfs:label": "Doubleday",
-          "@type": "Publisher"
+          "@id": "semlab:Q37481",
+          "rdfs:label": "Sibyl Moholy-Nagy",
+          "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41169",
-            "rdfs:label": "Block 0 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
+            "@id": "semlab:Q40738",
+            "rdfs:label": "Block 0 of U.C. Shows Hungarian Artist",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40445/0.txt"
           }
         ]
       }
     ],
     "mainSubject": [
       {
-        "@id": "_:bn253045",
+        "@id": "_:bn253048",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19556",
-          "rdfs:label": "Robert Rauschenberg",
+          "@id": "semlab:Q19395",
+          "rdfs:label": "L\u00e1szl\u00f3 Moholy-Nagy",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41169",
-            "rdfs:label": "Block 0 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
-          },
-          {
-            "@id": "semlab:Q41618",
-            "rdfs:label": "Block 2 of Rauschenberg's art goes international",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40284/2.txt"
-          }
-        ]
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253046",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19195",
-          "rdfs:label": "Calvin Tomkins",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41169",
-            "rdfs:label": "Block 0 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
-          },
-          {
-            "@id": "semlab:Q41618",
-            "rdfs:label": "Block 2 of Rauschenberg's art goes international",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40284/2.txt"
-          },
-          {
-            "@id": "semlab:Q49636",
-            "rdfs:label": "Block 123 of The Strange Dance: 9 Evenings: Theatre & Engineering as Creative Collaboration",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q49156/123.txt"
+            "@id": "semlab:Q40738",
+            "rdfs:label": "Block 0 of U.C. Shows Hungarian Artist",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40445/0.txt"
           }
         ]
       }
@@ -267,14 +211,14 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39781",
-    "rdfs:label": "The Other Hampton",
+    "@id": "semlab:Q35245",
+    "rdfs:label": "Finnegans Wake",
     "@type": [
       "Book"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253047",
+        "@id": "_:bn253049",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -285,7 +229,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253048",
+        "@id": "_:bn253050",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -294,7 +238,7 @@
         }
       },
       {
-        "@id": "_:bn253049",
+        "@id": "_:bn253051",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -303,51 +247,16 @@
         }
       }
     ],
-    "creator": [
+    "wikidataQid": [
       {
-        "@id": "_:bn253050",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37791",
-          "rdfs:label": "Judy Tomkins",
-          "@type": "Person"
-        },
-        "objectHasRole": [
-          {
-            "@id": "semlab:Q20538",
-            "rdfs:label": "photographer"
-          }
-        ],
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41669",
-            "rdfs:label": "Block 2 of Robert Rauschenberg",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn253051",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19195",
-          "rdfs:label": "Calvin Tomkins",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41669",
-            "rdfs:label": "Block 2 of Robert Rauschenberg",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
-          }
-        ]
+        "@value": "Q6507"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39785",
-    "rdfs:label": "Out in the Country",
+    "@id": "semlab:Q35272",
+    "rdfs:label": "The Gutenberg Galaxy",
     "@type": [
       "Book"
     ],
@@ -382,29 +291,34 @@
         }
       }
     ],
-    "creator": [
+    "author": [
       {
         "@id": "_:bn253055",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37866",
-          "rdfs:label": "Judy Pedersen",
+          "@id": "semlab:Q19435",
+          "rdfs:label": "Marshall McLuhan",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41568",
-            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
+            "@id": "semlab:Q40773",
+            "rdfs:label": "Block 0 of Esperanto",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40234/0.txt"
           }
         ]
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q363806"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39802",
-    "rdfs:label": "When Time Comes Near",
+    "@id": "semlab:Q35288",
+    "rdfs:label": "An Illustrated Dictionary of Pop Art",
     "@type": [
       "Book"
     ],
@@ -439,20 +353,20 @@
         }
       }
     ],
-    "creator": [
+    "author": [
       {
         "@id": "_:bn253059",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37866",
-          "rdfs:label": "Judy Pedersen",
+          "@id": "semlab:Q37891",
+          "rdfs:label": "Jos\u00e9 Pierre",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41568",
-            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
+            "@id": "semlab:Q41661",
+            "rdfs:label": "Block 2 of Acquisitions I: 'Extraordinary'",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40303/2.txt"
           }
         ]
       }
@@ -460,8 +374,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35198",
-    "rdfs:label": "A Day with Picasso",
+    "@id": "semlab:Q35309",
+    "rdfs:label": "Kiki's Paris: Artists and Lovers, 1900-1930",
     "@type": [
       "Book"
     ],
@@ -512,379 +426,6 @@
             "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39863/1.txt"
           },
           {
-            "@id": "semlab:Q41823",
-            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
-          },
-          {
-            "@id": "semlab:Q44160",
-            "rdfs:label": "Block 39 of Oral history interview with Julie B. Martin, 2018",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/39.txt"
-          },
-          {
-            "@id": "semlab:Q44182",
-            "rdfs:label": "Block 61 of Oral history interview with Julie B. Martin, 2018",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/61.txt"
-          }
-        ]
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1997-00-00T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 9,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "mainSubject": [
-      {
-        "@id": "_:bn253064",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19498",
-          "rdfs:label": "Pablo Picasso",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41266",
-            "rdfs:label": "Block 1 of Picture this: A day in the life of the young Picasso",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39863/1.txt"
-          },
-          {
-            "@id": "semlab:Q41823",
-            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
-          },
-          {
-            "@id": "semlab:Q44160",
-            "rdfs:label": "Block 39 of Oral history interview with Julie B. Martin, 2018",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/39.txt"
-          },
-          {
-            "@id": "semlab:Q44182",
-            "rdfs:label": "Block 61 of Oral history interview with Julie B. Martin, 2018",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q44122/61.txt"
-          }
-        ]
-      }
-    ],
-    "publisher": [
-      {
-        "@id": "_:bn253065",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19423",
-          "rdfs:label": "MIT Press",
-          "@type": "Publisher"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41823",
-            "rdfs:label": "Block 0 of Uncovering Snapshots of Parisian Life with Picasso",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40097/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35237",
-    "rdfs:label": "Experiment in Totality",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253066",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253067",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253068",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253069",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37481",
-          "rdfs:label": "Sibyl Moholy-Nagy",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40738",
-            "rdfs:label": "Block 0 of U.C. Shows Hungarian Artist",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40445/0.txt"
-          }
-        ]
-      }
-    ],
-    "mainSubject": [
-      {
-        "@id": "_:bn253070",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19395",
-          "rdfs:label": "L\u00e1szl\u00f3 Moholy-Nagy",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40738",
-            "rdfs:label": "Block 0 of U.C. Shows Hungarian Artist",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40445/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35245",
-    "rdfs:label": "Finnegans Wake",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253071",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253072",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253073",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q6507"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35272",
-    "rdfs:label": "The Gutenberg Galaxy",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253074",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253075",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253076",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253077",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19435",
-          "rdfs:label": "Marshall McLuhan",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40773",
-            "rdfs:label": "Block 0 of Esperanto",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40234/0.txt"
-          }
-        ]
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q363806"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35288",
-    "rdfs:label": "An Illustrated Dictionary of Pop Art",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253078",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253079",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253080",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253081",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37891",
-          "rdfs:label": "Jos\u00e9 Pierre",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41661",
-            "rdfs:label": "Block 2 of Acquisitions I: 'Extraordinary'",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40303/2.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q35309",
-    "rdfs:label": "Kiki's Paris: Artists and Lovers, 1900-1930",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253082",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253083",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253084",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253085",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19180",
-          "rdfs:label": "Billy Kl\u00fcver",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41266",
-            "rdfs:label": "Block 1 of Picture this: A day in the life of the young Picasso",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39863/1.txt"
-          },
-          {
             "@id": "semlab:Q40876",
             "rdfs:label": "Block 0 of A life's search for sex and a little fame",
             "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39973/0.txt"
@@ -902,7 +443,7 @@
         ]
       },
       {
-        "@id": "_:bn253086",
+        "@id": "_:bn253064",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19371",
@@ -947,7 +488,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn253087",
+        "@id": "_:bn253065",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q32547",
@@ -973,7 +514,7 @@
         ]
       },
       {
-        "@id": "_:bn253088",
+        "@id": "_:bn253066",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q32550",
@@ -1004,7 +545,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253089",
+        "@id": "_:bn253067",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q32613",
@@ -1027,7 +568,7 @@
     ],
     "contributor": [
       {
-        "@id": "_:bn253090",
+        "@id": "_:bn253068",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q35210",
@@ -1045,7 +586,7 @@
     ],
     "uses": [
       {
-        "@id": "_:bn253091",
+        "@id": "_:bn253069",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q44090",
@@ -1071,7 +612,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253092",
+        "@id": "_:bn253070",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1082,7 +623,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253093",
+        "@id": "_:bn253071",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1091,7 +632,7 @@
         }
       },
       {
-        "@id": "_:bn253094",
+        "@id": "_:bn253072",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1102,7 +643,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253095",
+        "@id": "_:bn253073",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19195",
@@ -1135,7 +676,7 @@
     ],
     "depicts": [
       {
-        "@id": "_:bn253096",
+        "@id": "_:bn253074",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37454",
@@ -1161,7 +702,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253097",
+        "@id": "_:bn253075",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1172,7 +713,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253098",
+        "@id": "_:bn253076",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1181,7 +722,7 @@
         }
       },
       {
-        "@id": "_:bn253099",
+        "@id": "_:bn253077",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1192,7 +733,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253100",
+        "@id": "_:bn253078",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37384",
@@ -1210,7 +751,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253101",
+        "@id": "_:bn253079",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q34632",
@@ -1241,7 +782,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253102",
+        "@id": "_:bn253080",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1252,7 +793,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253103",
+        "@id": "_:bn253081",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1261,7 +802,7 @@
         }
       },
       {
-        "@id": "_:bn253104",
+        "@id": "_:bn253082",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1272,7 +813,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253105",
+        "@id": "_:bn253083",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37258",
@@ -1295,7 +836,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn253106",
+        "@id": "_:bn253084",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19556",
@@ -1326,7 +867,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253107",
+        "@id": "_:bn253085",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1337,7 +878,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253108",
+        "@id": "_:bn253086",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1346,7 +887,7 @@
         }
       },
       {
-        "@id": "_:bn253109",
+        "@id": "_:bn253087",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1357,7 +898,7 @@
     ],
     "editor": [
       {
-        "@id": "_:bn253110",
+        "@id": "_:bn253088",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37469",
@@ -1383,7 +924,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253111",
+        "@id": "_:bn253089",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1394,7 +935,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253112",
+        "@id": "_:bn253090",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1403,7 +944,7 @@
         }
       },
       {
-        "@id": "_:bn253113",
+        "@id": "_:bn253091",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1414,7 +955,7 @@
     ],
     "editor": [
       {
-        "@id": "_:bn253114",
+        "@id": "_:bn253092",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q21259",
@@ -1440,7 +981,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253115",
+        "@id": "_:bn253093",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1451,7 +992,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253116",
+        "@id": "_:bn253094",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1460,7 +1001,7 @@
         }
       },
       {
-        "@id": "_:bn253117",
+        "@id": "_:bn253095",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1471,7 +1012,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253118",
+        "@id": "_:bn253096",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19300",
@@ -1514,7 +1055,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253119",
+        "@id": "_:bn253097",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1525,7 +1066,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253120",
+        "@id": "_:bn253098",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1534,7 +1075,7 @@
         }
       },
       {
-        "@id": "_:bn253121",
+        "@id": "_:bn253099",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1545,7 +1086,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253122",
+        "@id": "_:bn253100",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q724",
@@ -1563,7 +1104,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253123",
+        "@id": "_:bn253101",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q724",
@@ -1594,7 +1135,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253124",
+        "@id": "_:bn253102",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1605,7 +1146,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253125",
+        "@id": "_:bn253103",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1614,7 +1155,7 @@
         }
       },
       {
-        "@id": "_:bn253126",
+        "@id": "_:bn253104",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1625,7 +1166,7 @@
     ],
     "editor": [
       {
-        "@id": "_:bn253127",
+        "@id": "_:bn253105",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q21259",
@@ -1651,7 +1192,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253128",
+        "@id": "_:bn253106",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1662,7 +1203,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253129",
+        "@id": "_:bn253107",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1671,7 +1212,7 @@
         }
       },
       {
-        "@id": "_:bn253130",
+        "@id": "_:bn253108",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1682,7 +1223,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253131",
+        "@id": "_:bn253109",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19143",
@@ -1700,7 +1241,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253132",
+        "@id": "_:bn253110",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19143",
@@ -1716,7 +1257,7 @@
         ]
       },
       {
-        "@id": "_:bn253133",
+        "@id": "_:bn253111",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36785",
@@ -1734,7 +1275,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253134",
+        "@id": "_:bn253112",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q34816",
@@ -1760,7 +1301,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253135",
+        "@id": "_:bn253113",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1771,7 +1312,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253136",
+        "@id": "_:bn253114",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1780,7 +1321,7 @@
         }
       },
       {
-        "@id": "_:bn253137",
+        "@id": "_:bn253115",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1803,7 +1344,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn253138",
+        "@id": "_:bn253116",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19556",
@@ -1829,7 +1370,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253139",
+        "@id": "_:bn253117",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1840,7 +1381,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253140",
+        "@id": "_:bn253118",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1849,7 +1390,7 @@
         }
       },
       {
-        "@id": "_:bn253141",
+        "@id": "_:bn253119",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1860,7 +1401,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253142",
+        "@id": "_:bn253120",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q21259",
@@ -1898,7 +1439,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253143",
+        "@id": "_:bn253121",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -1909,7 +1450,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253144",
+        "@id": "_:bn253122",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1918,7 +1459,7 @@
         }
       },
       {
-        "@id": "_:bn253145",
+        "@id": "_:bn253123",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -1929,7 +1470,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253146",
+        "@id": "_:bn253124",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q34599",
@@ -1947,7 +1488,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253147",
+        "@id": "_:bn253125",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37940",
@@ -1990,7 +1531,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253148",
+        "@id": "_:bn253126",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2001,7 +1542,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253149",
+        "@id": "_:bn253127",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2010,7 +1551,7 @@
         }
       },
       {
-        "@id": "_:bn253150",
+        "@id": "_:bn253128",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2021,7 +1562,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253151",
+        "@id": "_:bn253129",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36088",
@@ -2042,6 +1583,339 @@
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q36220",
     "rdfs:label": "The Anxious Object",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253130",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253131",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253132",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253133",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37141",
+          "rdfs:label": "Harold Rosenberg",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41623",
+            "rdfs:label": "Block 2 of Art Notes: The Sounds That Mushrooms Make",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39963/2.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q36232",
+    "rdfs:label": "Art and Culture",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253134",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253135",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253136",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253137",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36736",
+          "rdfs:label": "Clement Greenberg",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41321",
+            "rdfs:label": "Block 1 of John Latham on Robert Rauschenberg's Dirt Painting (for John Cage) circa 1953",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40104/1.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q36235",
+    "rdfs:label": "Art and Innovation: The Xerox PARC Artist-in-Residence Program",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253138",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253139",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253140",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253141",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19423",
+          "rdfs:label": "MIT Press",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41834",
+            "rdfs:label": "Block 0 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
+          }
+        ]
+      }
+    ],
+    "contributor": [
+      {
+        "@id": "_:bn253142",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37821",
+          "rdfs:label": "Roger F. Malina",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41834",
+            "rdfs:label": "Block 0 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn253143",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36552",
+          "rdfs:label": "Paul DeMarinis",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41835",
+            "rdfs:label": "Block 1 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn253144",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q38422",
+          "rdfs:label": "Pamela Z",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41835",
+            "rdfs:label": "Block 1 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn253145",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q38252",
+          "rdfs:label": "Stephen Wilson",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41835",
+            "rdfs:label": "Block 1 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn253146",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36676",
+          "rdfs:label": "Rich Gold",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41835",
+            "rdfs:label": "Block 1 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
+          }
+        ]
+      }
+    ],
+    "mainSubject": [
+      {
+        "@id": "_:bn253147",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q39073",
+          "rdfs:label": "PARC Artist-in-Residence Program",
+          "@type": "Project"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41834",
+            "rdfs:label": "Block 0 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
+          }
+        ]
+      }
+    ],
+    "editor": [
+      {
+        "@id": "_:bn253148",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36843",
+          "rdfs:label": "Craig Harris",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41834",
+            "rdfs:label": "Block 0 of The artist in the machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q36276",
+    "rdfs:label": "Bhagavad Gita",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253149",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253150",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253151",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q46802"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q36286",
+    "rdfs:label": "The Block (Herb Goro)",
     "@type": [
       "Book"
     ],
@@ -2081,24 +1955,36 @@
         "@id": "_:bn253155",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37141",
-          "rdfs:label": "Harold Rosenberg",
+          "@id": "semlab:Q36698",
+          "rdfs:label": "Herb Goro",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41623",
-            "rdfs:label": "Block 2 of Art Notes: The Sounds That Mushrooms Make",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39963/2.txt"
+            "@id": "semlab:Q41903",
+            "rdfs:label": "Block 1 of Automated house joins art, science",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40187/1.txt"
           }
         ]
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1970-03-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 10,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q36232",
-    "rdfs:label": "Art and Culture",
+    "@id": "semlab:Q36353",
+    "rdfs:label": "The Computer Artist's Handbook",
     "@type": [
       "Book"
     ],
@@ -2138,351 +2024,6 @@
         "@id": "_:bn253159",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q36736",
-          "rdfs:label": "Clement Greenberg",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41321",
-            "rdfs:label": "Block 1 of John Latham on Robert Rauschenberg's Dirt Painting (for John Cage) circa 1953",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40104/1.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q36235",
-    "rdfs:label": "Art and Innovation: The Xerox PARC Artist-in-Residence Program",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253160",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253161",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253162",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "publisher": [
-      {
-        "@id": "_:bn253163",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19423",
-          "rdfs:label": "MIT Press",
-          "@type": "Publisher"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41834",
-            "rdfs:label": "Block 0 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
-          }
-        ]
-      }
-    ],
-    "contributor": [
-      {
-        "@id": "_:bn253164",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37821",
-          "rdfs:label": "Roger F. Malina",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41834",
-            "rdfs:label": "Block 0 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn253165",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q36552",
-          "rdfs:label": "Paul DeMarinis",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41835",
-            "rdfs:label": "Block 1 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn253166",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q38422",
-          "rdfs:label": "Pamela Z",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41835",
-            "rdfs:label": "Block 1 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn253167",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q38252",
-          "rdfs:label": "Stephen Wilson",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41835",
-            "rdfs:label": "Block 1 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn253168",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q36676",
-          "rdfs:label": "Rich Gold",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41835",
-            "rdfs:label": "Block 1 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/1.txt"
-          }
-        ]
-      }
-    ],
-    "mainSubject": [
-      {
-        "@id": "_:bn253169",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q39073",
-          "rdfs:label": "PARC Artist-in-Residence Program",
-          "@type": "Project"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41834",
-            "rdfs:label": "Block 0 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
-          }
-        ]
-      }
-    ],
-    "editor": [
-      {
-        "@id": "_:bn253170",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q36843",
-          "rdfs:label": "Craig Harris",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41834",
-            "rdfs:label": "Block 0 of The artist in the machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40111/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q36276",
-    "rdfs:label": "Bhagavad Gita",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253171",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253172",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253173",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q46802"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q36286",
-    "rdfs:label": "The Block (Herb Goro)",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253174",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253175",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253176",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253177",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q36698",
-          "rdfs:label": "Herb Goro",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41903",
-            "rdfs:label": "Block 1 of Automated house joins art, science",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40187/1.txt"
-          }
-        ]
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1970-03-00T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 10,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q36353",
-    "rdfs:label": "The Computer Artist's Handbook",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253178",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253179",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253180",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253181",
-        "@type": "RelEvent",
-        "agentObj": {
           "@id": "semlab:Q28391",
           "rdfs:label": "Lillian Schwartz",
           "@type": "Person"
@@ -2496,7 +2037,7 @@
         ]
       },
       {
-        "@id": "_:bn253182",
+        "@id": "_:bn253160",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37328",
@@ -2534,7 +2075,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253183",
+        "@id": "_:bn253161",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2545,7 +2086,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253184",
+        "@id": "_:bn253162",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2554,7 +2095,7 @@
         }
       },
       {
-        "@id": "_:bn253185",
+        "@id": "_:bn253163",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2565,7 +2106,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253186",
+        "@id": "_:bn253164",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37052",
@@ -2583,7 +2124,7 @@
     ],
     "shownAt": [
       {
-        "@id": "_:bn253187",
+        "@id": "_:bn253165",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q38974",
@@ -2614,7 +2155,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253188",
+        "@id": "_:bn253166",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2625,7 +2166,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253189",
+        "@id": "_:bn253167",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2634,7 +2175,7 @@
         }
       },
       {
-        "@id": "_:bn253190",
+        "@id": "_:bn253168",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2645,7 +2186,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253191",
+        "@id": "_:bn253169",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q38198",
@@ -2698,7 +2239,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253192",
+        "@id": "_:bn253170",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2709,7 +2250,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253193",
+        "@id": "_:bn253171",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2718,7 +2259,7 @@
         }
       },
       {
-        "@id": "_:bn253194",
+        "@id": "_:bn253172",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2729,7 +2270,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253195",
+        "@id": "_:bn253173",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36292",
@@ -2747,7 +2288,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253196",
+        "@id": "_:bn253174",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q34289",
@@ -2785,7 +2326,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253197",
+        "@id": "_:bn253175",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2796,7 +2337,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253198",
+        "@id": "_:bn253176",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2805,7 +2346,7 @@
         }
       },
       {
-        "@id": "_:bn253199",
+        "@id": "_:bn253177",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2816,7 +2357,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253200",
+        "@id": "_:bn253178",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36381",
@@ -2842,7 +2383,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253201",
+        "@id": "_:bn253179",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2853,7 +2394,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253202",
+        "@id": "_:bn253180",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2862,7 +2403,7 @@
         }
       },
       {
-        "@id": "_:bn253203",
+        "@id": "_:bn253181",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2873,7 +2414,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253204",
+        "@id": "_:bn253182",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37263",
@@ -2899,7 +2440,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253205",
+        "@id": "_:bn253183",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -2910,7 +2451,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253206",
+        "@id": "_:bn253184",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -2919,7 +2460,7 @@
         }
       },
       {
-        "@id": "_:bn253207",
+        "@id": "_:bn253185",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -2930,7 +2471,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253208",
+        "@id": "_:bn253186",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37744",
@@ -2968,6 +2509,357 @@
     ],
     "instanceOf": [
       {
+        "@id": "_:bn253187",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253188",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253189",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253190",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37680",
+          "rdfs:label": "Chip Lord",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40625",
+            "rdfs:label": "Block 0 of From Where I Sit: Gadget now a way of life",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/0.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn253191",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q34083",
+          "rdfs:label": "Ant Farm",
+          "@type": "Organization"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40629",
+            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
+          }
+        ]
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253192",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21504",
+          "rdfs:label": "E. P. Dutton",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40629",
+            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
+          }
+        ]
+      }
+    ],
+    "placeOfPublication": [
+      {
+        "@id": "_:bn253193",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40629",
+            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39267",
+    "rdfs:label": "The Bauhaus: Weimar, Dessau, Berlin, Chicago",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253194",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253195",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253196",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253197",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q38255",
+          "rdfs:label": "Hans M. Wingler",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40991",
+            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
+          }
+        ]
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253198",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19423",
+          "rdfs:label": "MIT Press",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40991",
+            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
+          }
+        ]
+      }
+    ],
+    "mainSubject": [
+      {
+        "@id": "_:bn253199",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29703",
+          "rdfs:label": "Bauhaus",
+          "@type": "Group"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40991",
+            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39284",
+    "rdfs:label": "An Introduction to the American Underground Film",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253200",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253201",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253202",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253203",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37012",
+          "rdfs:label": "Sheldon Renan",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41942",
+            "rdfs:label": "Block 0 of Experiments In Art Group Bills Meeting",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40237/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39333",
+    "rdfs:label": "The Bride and the Bachelors",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253204",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253205",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253206",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "date": [
+      {
+        "@value": {
+          "time": "+1965-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253207",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19195",
+          "rdfs:label": "Calvin Tomkins",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41170",
+            "rdfs:label": "Block 1 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/1.txt"
+          }
+        ]
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253208",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19195",
+          "rdfs:label": "Calvin Tomkins",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40857",
+            "rdfs:label": "Block 1 of An art era sits for a 'group portrait'",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40257/1.txt"
+          },
+          {
+            "@id": "semlab:Q41669",
+            "rdfs:label": "Block 2 of Robert Rauschenberg",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39346",
+    "rdfs:label": "Calder's Universe",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
         "@id": "_:bn253209",
         "@type": "RelEvent",
         "agentObj": {
@@ -2996,73 +2888,60 @@
           "@type": "SemanticLabProject"
         }
       }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39375",
+    "rdfs:label": "Charmed Circle: Gertrude Stein & Company",
+    "@type": [
+      "Book"
     ],
-    "author": [
+    "instanceOf": [
       {
         "@id": "_:bn253212",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37680",
-          "rdfs:label": "Chip Lord",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40625",
-            "rdfs:label": "Block 0 of From Where I Sit: Gadget now a way of life",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/0.txt"
-          }
-        ]
-      },
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn253213",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q34083",
-          "rdfs:label": "Ant Farm",
-          "@type": "Organization"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40629",
-            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
-          }
-        ]
-      }
-    ],
-    "publisher": [
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
       {
         "@id": "_:bn253214",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q21504",
-          "rdfs:label": "E. P. Dutton",
-          "@type": "Publisher"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40629",
-            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
-          }
-        ]
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
       }
     ],
-    "placeOfPublication": [
+    "author": [
       {
         "@id": "_:bn253215",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
+          "@id": "semlab:Q37069",
+          "rdfs:label": "James R. Mellow",
+          "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q40629",
-            "rdfs:label": "Block 2 of From Where I Sit: Gadget now a way of life",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q39869/2.txt"
+            "@id": "semlab:Q41174",
+            "rdfs:label": "Block 2 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/2.txt"
           }
         ]
       }
@@ -3070,8 +2949,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39267",
-    "rdfs:label": "The Bauhaus: Weimar, Dessau, Berlin, Chicago",
+    "@id": "semlab:Q39381",
+    "rdfs:label": "A Safe House",
     "@type": [
       "Book"
     ],
@@ -3111,344 +2990,6 @@
         "@id": "_:bn253219",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q38255",
-          "rdfs:label": "Hans M. Wingler",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40991",
-            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
-          }
-        ]
-      }
-    ],
-    "publisher": [
-      {
-        "@id": "_:bn253220",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19423",
-          "rdfs:label": "MIT Press",
-          "@type": "Publisher"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40991",
-            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
-          }
-        ]
-      }
-    ],
-    "mainSubject": [
-      {
-        "@id": "_:bn253221",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29703",
-          "rdfs:label": "Bauhaus",
-          "@type": "Group"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40991",
-            "rdfs:label": "Block 0 of Voluminous Story of the Bauhaus Art School",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40298/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39284",
-    "rdfs:label": "An Introduction to the American Underground Film",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253222",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253223",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253224",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253225",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37012",
-          "rdfs:label": "Sheldon Renan",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41942",
-            "rdfs:label": "Block 0 of Experiments In Art Group Bills Meeting",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40237/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39333",
-    "rdfs:label": "The Bride and the Bachelors",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253226",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253227",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253228",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "date": [
-      {
-        "@value": {
-          "time": "+1965-00-00T00:00:00Z",
-          "timezone": 0,
-          "before": 0,
-          "after": 0,
-          "precision": 9,
-          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253229",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19195",
-          "rdfs:label": "Calvin Tomkins",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41170",
-            "rdfs:label": "Block 1 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/1.txt"
-          }
-        ]
-      }
-    ],
-    "creator": [
-      {
-        "@id": "_:bn253230",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19195",
-          "rdfs:label": "Calvin Tomkins",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q40857",
-            "rdfs:label": "Block 1 of An art era sits for a 'group portrait'",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40257/1.txt"
-          },
-          {
-            "@id": "semlab:Q41669",
-            "rdfs:label": "Block 2 of Robert Rauschenberg",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39346",
-    "rdfs:label": "Calder's Universe",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253231",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253232",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253233",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39375",
-    "rdfs:label": "Charmed Circle: Gertrude Stein & Company",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253234",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253235",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253236",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253237",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q37069",
-          "rdfs:label": "James R. Mellow",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41174",
-            "rdfs:label": "Block 2 of Dark images of a Pop decade",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/2.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39381",
-    "rdfs:label": "A Safe House",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253238",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253239",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253240",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "creator": [
-      {
-        "@id": "_:bn253241",
-        "@type": "RelEvent",
-        "agentObj": {
           "@id": "semlab:Q37744",
           "rdfs:label": "Ann Jean Thomas",
           "@type": "Person"
@@ -3484,7 +3025,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253242",
+        "@id": "_:bn253220",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -3495,7 +3036,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253243",
+        "@id": "_:bn253221",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -3504,7 +3045,7 @@
         }
       },
       {
-        "@id": "_:bn253244",
+        "@id": "_:bn253222",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -3515,7 +3056,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn253245",
+        "@id": "_:bn253223",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19195",
@@ -3570,7 +3111,7 @@
     ],
     "publisher": [
       {
-        "@id": "_:bn253246",
+        "@id": "_:bn253224",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q35992",
@@ -3623,7 +3164,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn253247",
+        "@id": "_:bn253225",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19195",
@@ -3651,7 +3192,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn253248",
+        "@id": "_:bn253226",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36584",
@@ -3677,7 +3218,7 @@
         ]
       },
       {
-        "@id": "_:bn253249",
+        "@id": "_:bn253227",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19143",
@@ -3703,7 +3244,7 @@
         ]
       },
       {
-        "@id": "_:bn253250",
+        "@id": "_:bn253228",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19469",
@@ -3724,7 +3265,7 @@
         ]
       },
       {
-        "@id": "_:bn253251",
+        "@id": "_:bn253229",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q38246",
@@ -3745,7 +3286,7 @@
         ]
       },
       {
-        "@id": "_:bn253252",
+        "@id": "_:bn253230",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19263",
@@ -3766,7 +3307,7 @@
         ]
       },
       {
-        "@id": "_:bn253253",
+        "@id": "_:bn253231",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24408",
@@ -3782,7 +3323,7 @@
         ]
       },
       {
-        "@id": "_:bn253254",
+        "@id": "_:bn253232",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19472",
@@ -3803,7 +3344,7 @@
         ]
       },
       {
-        "@id": "_:bn253255",
+        "@id": "_:bn253233",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37533",
@@ -3819,7 +3360,7 @@
         ]
       },
       {
-        "@id": "_:bn253256",
+        "@id": "_:bn253234",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q27772",
@@ -3835,7 +3376,7 @@
         ]
       },
       {
-        "@id": "_:bn253257",
+        "@id": "_:bn253235",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19366",
@@ -3851,7 +3392,7 @@
         ]
       },
       {
-        "@id": "_:bn253258",
+        "@id": "_:bn253236",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q36129",
@@ -3869,7 +3410,7 @@
     ],
     "depicts": [
       {
-        "@id": "_:bn253259",
+        "@id": "_:bn253237",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19263",
@@ -3887,7 +3428,7 @@
     ],
     "mentions": [
       {
-        "@id": "_:bn253260",
+        "@id": "_:bn253238",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19263",
@@ -3903,7 +3444,7 @@
         ]
       },
       {
-        "@id": "_:bn253261",
+        "@id": "_:bn253239",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24408",
@@ -3924,6 +3465,347 @@
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q39419",
     "rdfs:label": "Sensitive Chaos",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253240",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253241",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253242",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253243",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37338",
+          "rdfs:label": "Theodor Schwenk",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41184",
+            "rdfs:label": "Block 0 of Good Looking for the New Year",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40523/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39524",
+    "rdfs:label": "The Lathe of Heaven",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253244",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253245",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253246",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253247",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36770",
+          "rdfs:label": "Ursula K. Le Guin",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40656",
+            "rdfs:label": "Block 2 of Race Machine helps you shed your skin",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40428/2.txt"
+          }
+        ]
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q132062"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39548",
+    "rdfs:label": "The Life of Reason",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253248",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253249",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253250",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253251",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27376",
+          "rdfs:label": "George Santayana",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q40745",
+            "rdfs:label": "Block 0 of MOMA Looks at Machine",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40227/0.txt"
+          }
+        ]
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253252",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q27376",
+          "rdfs:label": "George Santayana",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41738",
+            "rdfs:label": "Block 0 of On the Arts: Instant History at the MOMA",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40013/0.txt"
+          }
+        ]
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q7747205"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39554",
+    "rdfs:label": "Stoned Moon Book",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253253",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253254",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253255",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253256",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19556",
+          "rdfs:label": "Robert Rauschenberg",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41827",
+            "rdfs:label": "Block 2 of The 1st mission to the moon: a view by Rauschenberg",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40101/2.txt"
+          },
+          {
+            "@id": "semlab:Q49445",
+            "rdfs:label": "Block 144 of Robert Rauschenberg, Robert Whitman and Billy Kl\u00fcver: From '9 Evenings' to 'Experiments in Art and Technology'",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q49155/144.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39572",
+    "rdfs:label": "The Long Short Cut",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253257",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253258",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253259",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253260",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q36557",
+          "rdfs:label": "Andrew Garve",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41883",
+            "rdfs:label": "Block 1 of 'Compusicians' At Consoles: 'Avant Garde' Of The 70's?",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40168/1.txt"
+          }
+        ]
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253261",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q34824",
+          "rdfs:label": "Harper & Row",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41883",
+            "rdfs:label": "Block 1 of 'Compusicians' At Consoles: 'Avant Garde' Of The 70's?",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40168/1.txt"
+          }
+        ]
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q17113086"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39593",
+    "rdfs:label": "M",
     "@type": [
       "Book"
     ],
@@ -3963,15 +3845,15 @@
         "@id": "_:bn253265",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37338",
-          "rdfs:label": "Theodor Schwenk",
+          "@id": "semlab:Q724",
+          "rdfs:label": "John Cage",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41184",
-            "rdfs:label": "Block 0 of Good Looking for the New Year",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40523/0.txt"
+            "@id": "semlab:Q41257",
+            "rdfs:label": "Block 0 of Cage Concert Scheduled At Eastfield",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40359/0.txt"
           }
         ]
       }
@@ -3979,8 +3861,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39524",
-    "rdfs:label": "The Lathe of Heaven",
+    "@id": "semlab:Q39613",
+    "rdfs:label": "The Making of a Counter Culture",
     "@type": [
       "Book"
     ],
@@ -4020,29 +3902,29 @@
         "@id": "_:bn253269",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q36770",
-          "rdfs:label": "Ursula K. Le Guin",
+          "@id": "semlab:Q37171",
+          "rdfs:label": "Theodore Roszak (1933-2011)",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q40656",
-            "rdfs:label": "Block 2 of Race Machine helps you shed your skin",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40428/2.txt"
+            "@id": "semlab:Q40599",
+            "rdfs:label": "Block 0 of Nature Boy",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40186/0.txt"
           }
         ]
       }
     ],
     "wikidataQid": [
       {
-        "@value": "Q132062"
+        "@value": "Q7749719"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39548",
-    "rdfs:label": "The Life of Reason",
+    "@id": "semlab:Q39618",
+    "rdfs:label": "The Tiny Patient",
     "@type": [
       "Book"
     ],
@@ -4082,53 +3964,30 @@
         "@id": "_:bn253273",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q27376",
-          "rdfs:label": "George Santayana",
+          "@id": "semlab:Q37866",
+          "rdfs:label": "Judy Pedersen",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q40745",
-            "rdfs:label": "Block 0 of MOMA Looks at Machine",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40227/0.txt"
+            "@id": "semlab:Q41568",
+            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
           }
         ]
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn253274",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q27376",
-          "rdfs:label": "George Santayana",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41738",
-            "rdfs:label": "Block 0 of On the Arts: Instant History at the MOMA",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40013/0.txt"
-          }
-        ]
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q7747205"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39554",
-    "rdfs:label": "Stoned Moon Book",
+    "@id": "semlab:Q39637",
+    "rdfs:label": "Merchants and Masterpieces",
     "@type": [
       "Book"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253275",
+        "@id": "_:bn253274",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -4139,7 +3998,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253276",
+        "@id": "_:bn253275",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -4148,7 +4007,7 @@
         }
       },
       {
-        "@id": "_:bn253277",
+        "@id": "_:bn253276",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -4157,25 +4016,38 @@
         }
       }
     ],
+    "depicts": [
+      {
+        "@id": "_:bn253277",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q34379",
+          "rdfs:label": "Metropolitan Museum of Art",
+          "@type": "Museum"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41669",
+            "rdfs:label": "Block 2 of Robert Rauschenberg",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
+          }
+        ]
+      }
+    ],
     "creator": [
       {
         "@id": "_:bn253278",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19556",
-          "rdfs:label": "Robert Rauschenberg",
+          "@id": "semlab:Q19195",
+          "rdfs:label": "Calvin Tomkins",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41827",
-            "rdfs:label": "Block 2 of The 1st mission to the moon: a view by Rauschenberg",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40101/2.txt"
-          },
-          {
-            "@id": "semlab:Q49445",
-            "rdfs:label": "Block 144 of Robert Rauschenberg, Robert Whitman and Billy Kl\u00fcver: From '9 Evenings' to 'Experiments in Art and Technology'",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q49155/144.txt"
+            "@id": "semlab:Q41669",
+            "rdfs:label": "Block 2 of Robert Rauschenberg",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
           }
         ]
       }
@@ -4183,8 +4055,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39572",
-    "rdfs:label": "The Long Short Cut",
+    "@id": "semlab:Q39659",
+    "rdfs:label": "Mind and Body",
     "@type": [
       "Book"
     ],
@@ -4224,130 +4096,50 @@
         "@id": "_:bn253282",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q36557",
-          "rdfs:label": "Andrew Garve",
+          "@id": "semlab:Q35441",
+          "rdfs:label": "Stephen Black",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41883",
-            "rdfs:label": "Block 1 of 'Compusicians' At Consoles: 'Avant Garde' Of The 70's?",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40168/1.txt"
+            "@id": "semlab:Q40602",
+            "rdfs:label": "Block 2 of Nature Boy",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40186/2.txt"
           }
         ]
       }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39724",
+    "rdfs:label": "Nathaniel Hawthorne in His Times",
+    "@type": [
+      "Book"
     ],
-    "publisher": [
+    "instanceOf": [
       {
         "@id": "_:bn253283",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q34824",
-          "rdfs:label": "Harper & Row",
-          "@type": "Publisher"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41883",
-            "rdfs:label": "Block 1 of 'Compusicians' At Consoles: 'Avant Garde' Of The 70's?",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40168/1.txt"
-          }
-        ]
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
       }
     ],
-    "wikidataQid": [
-      {
-        "@value": "Q17113086"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39593",
-    "rdfs:label": "M",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
+    "partOfProject": [
       {
         "@id": "_:bn253284",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
         }
-      }
-    ],
-    "partOfProject": [
+      },
       {
         "@id": "_:bn253285",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253286",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20517",
-          "rdfs:label": "E.A.T. Bibliography Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "creator": [
-      {
-        "@id": "_:bn253287",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q724",
-          "rdfs:label": "John Cage",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q41257",
-            "rdfs:label": "Block 0 of Cage Concert Scheduled At Eastfield",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40359/0.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39613",
-    "rdfs:label": "The Making of a Counter Culture",
-    "@type": [
-      "Book"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn253288",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20639",
-          "rdfs:label": "book",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn253289",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn253290",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -4358,38 +4150,33 @@
     ],
     "author": [
       {
-        "@id": "_:bn253291",
+        "@id": "_:bn253286",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37171",
-          "rdfs:label": "Theodore Roszak (1933-2011)",
+          "@id": "semlab:Q37069",
+          "rdfs:label": "James R. Mellow",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q40599",
-            "rdfs:label": "Block 0 of Nature Boy",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40186/0.txt"
+            "@id": "semlab:Q41174",
+            "rdfs:label": "Block 2 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/2.txt"
           }
         ]
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q7749719"
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39618",
-    "rdfs:label": "The Tiny Patient",
+    "@id": "semlab:Q39763",
+    "rdfs:label": "Walden",
     "@type": [
       "Book"
     ],
     "instanceOf": [
       {
-        "@id": "_:bn253292",
+        "@id": "_:bn253287",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20639",
@@ -4400,7 +4187,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn253293",
+        "@id": "_:bn253288",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -4409,7 +4196,7 @@
         }
       },
       {
-        "@id": "_:bn253294",
+        "@id": "_:bn253289",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20517",
@@ -4418,20 +4205,115 @@
         }
       }
     ],
-    "creator": [
+    "wikidataQid": [
       {
-        "@id": "_:bn253295",
+        "@value": "Q863534"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39766",
+    "rdfs:label": "Off the Wall: Robert Rauschenberg and the Art World of Our Time",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253290",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q37866",
-          "rdfs:label": "Judy Pedersen",
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253291",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253292",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "publisher": [
+      {
+        "@id": "_:bn253293",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q34136",
+          "rdfs:label": "Doubleday",
+          "@type": "Publisher"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41169",
+            "rdfs:label": "Block 0 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
+          }
+        ]
+      }
+    ],
+    "mainSubject": [
+      {
+        "@id": "_:bn253294",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19556",
+          "rdfs:label": "Robert Rauschenberg",
           "@type": "Person"
         },
         "referenceBlock": [
           {
-            "@id": "semlab:Q41568",
-            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
+            "@id": "semlab:Q41169",
+            "rdfs:label": "Block 0 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
+          },
+          {
+            "@id": "semlab:Q41618",
+            "rdfs:label": "Block 2 of Rauschenberg's art goes international",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40284/2.txt"
+          }
+        ]
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn253295",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19195",
+          "rdfs:label": "Calvin Tomkins",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41169",
+            "rdfs:label": "Block 0 of Dark images of a Pop decade",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40044/0.txt"
+          },
+          {
+            "@id": "semlab:Q41618",
+            "rdfs:label": "Block 2 of Rauschenberg's art goes international",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40284/2.txt"
+          },
+          {
+            "@id": "semlab:Q49636",
+            "rdfs:label": "Block 123 of The Strange Dance: 9 Evenings: Theatre & Engineering as Creative Collaboration",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q49156/123.txt"
           }
         ]
       }
@@ -4439,8 +4321,8 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q39637",
-    "rdfs:label": "Merchants and Masterpieces",
+    "@id": "semlab:Q39781",
+    "rdfs:label": "The Other Hampton",
     "@type": [
       "Book"
     ],
@@ -4475,15 +4357,21 @@
         }
       }
     ],
-    "depicts": [
+    "creator": [
       {
         "@id": "_:bn253299",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q34379",
-          "rdfs:label": "Metropolitan Museum of Art",
-          "@type": "Museum"
+          "@id": "semlab:Q37791",
+          "rdfs:label": "Judy Tomkins",
+          "@type": "Person"
         },
+        "objectHasRole": [
+          {
+            "@id": "semlab:Q20538",
+            "rdfs:label": "photographer"
+          }
+        ],
         "referenceBlock": [
           {
             "@id": "semlab:Q41669",
@@ -4491,9 +4379,7 @@
             "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
           }
         ]
-      }
-    ],
-    "creator": [
+      },
       {
         "@id": "_:bn253300",
         "@type": "RelEvent",
@@ -4507,6 +4393,120 @@
             "@id": "semlab:Q41669",
             "rdfs:label": "Block 2 of Robert Rauschenberg",
             "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40307/2.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39785",
+    "rdfs:label": "Out in the Country",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253301",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253302",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253303",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253304",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37866",
+          "rdfs:label": "Judy Pedersen",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41568",
+            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q39802",
+    "rdfs:label": "When Time Comes Near",
+    "@type": [
+      "Book"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn253305",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20639",
+          "rdfs:label": "book",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn253306",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn253307",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20517",
+          "rdfs:label": "E.A.T. Bibliography Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "creator": [
+      {
+        "@id": "_:bn253308",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q37866",
+          "rdfs:label": "Judy Pedersen",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q41568",
+            "rdfs:label": "Block 0 of Festival highlights Warwick artists",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q40425/0.txt"
           }
         ]
       }
