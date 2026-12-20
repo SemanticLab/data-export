@@ -1,8 +1,8 @@
 [
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q30540",
-    "rdfs:label": "the American Federation of Arts",
+    "@id": "semlab:Q31387",
+    "rdfs:label": "Academy of Fine Arts Rome",
     "@type": [
       "Organization"
     ],
@@ -28,9 +28,69 @@
         }
       }
     ],
+    "wikidataQid": [
+      {
+        "@value": "Q338481"
+      }
+    ],
     "location": [
       {
         "@id": "_:bn313279",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28971",
+          "rdfs:label": "Rome (Italy)",
+          "@type": "City"
+        }
+      },
+      {
+        "@id": "_:bn313280",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q25745",
+          "rdfs:label": "Italy",
+          "@type": "Country"
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q31410",
+    "rdfs:label": "Casa Italiana, Columbia University",
+    "@type": [
+      "Organization"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn313281",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn313282",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
+        "@value": "Q5047836"
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn313283",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -38,34 +98,55 @@
           "@type": "City"
         }
       }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q31420",
+    "rdfs:label": "Rome-New York Foundation",
+    "@type": [
+      "Organization"
     ],
-    "collaboratedWith": [
+    "instanceOf": [
       {
-        "@id": "_:bn313280",
+        "@id": "_:bn313284",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q30280",
-          "rdfs:label": "Gaspero Del Corso",
-          "@type": "Person"
-        },
-        "date": [
-          "+1948-00-00T00:00:00Z"
-        ],
-        "location": [
-          {
-            "@id": "semlab:Q28971",
-            "rdfs:label": "Rome (Italy)"
-          }
-        ],
-        "statedIn": [
-          {
-            "@id": "semlab:Q30294",
-            "rdfs:label": "1948 (Roma-New York Chapter)"
-          }
-        ],
-        "pageNumber": [
-          "48"
-        ]
+          "@id": "semlab:Q19049",
+          "rdfs:label": "organization",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn313285",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn313286",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q25745",
+          "rdfs:label": "Italy",
+          "@type": "Country"
+        }
+      },
+      {
+        "@id": "_:bn313287",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28971",
+          "rdfs:label": "Rome (Italy)",
+          "@type": "City"
+        }
       }
     ]
   },
@@ -79,7 +160,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn313281",
+        "@id": "_:bn313288",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -88,7 +169,7 @@
         }
       },
       {
-        "@id": "_:bn313282",
+        "@id": "_:bn313289",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24537",
@@ -99,7 +180,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn313283",
+        "@id": "_:bn313290",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28901",
@@ -110,7 +191,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn313284",
+        "@id": "_:bn313291",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
@@ -130,7 +211,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn313285",
+        "@id": "_:bn313292",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19049",
@@ -139,7 +220,7 @@
         }
       },
       {
-        "@id": "_:bn313286",
+        "@id": "_:bn313293",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q21676",
@@ -150,7 +231,7 @@
     ],
     "precededBy": [
       {
-        "@id": "_:bn313287",
+        "@id": "_:bn313294",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30531",
@@ -170,7 +251,7 @@
     ],
     "member": [
       {
-        "@id": "_:bn313288",
+        "@id": "_:bn313295",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30439",
@@ -191,7 +272,7 @@
         ]
       },
       {
-        "@id": "_:bn313289",
+        "@id": "_:bn313296",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30449",
@@ -212,7 +293,7 @@
         ]
       },
       {
-        "@id": "_:bn313290",
+        "@id": "_:bn313297",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30288",
@@ -233,7 +314,7 @@
         ]
       },
       {
-        "@id": "_:bn313291",
+        "@id": "_:bn313298",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30452",
@@ -254,7 +335,7 @@
         ]
       },
       {
-        "@id": "_:bn313292",
+        "@id": "_:bn313299",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30454",
@@ -275,7 +356,7 @@
         ]
       },
       {
-        "@id": "_:bn313293",
+        "@id": "_:bn313300",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30436",
@@ -296,7 +377,7 @@
         ]
       },
       {
-        "@id": "_:bn313294",
+        "@id": "_:bn313301",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30453",
@@ -317,7 +398,7 @@
         ]
       },
       {
-        "@id": "_:bn313295",
+        "@id": "_:bn313302",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30450",
@@ -340,7 +421,7 @@
     ],
     "contributedTo": [
       {
-        "@id": "_:bn313296",
+        "@id": "_:bn313303",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30599",
@@ -366,121 +447,20 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn313297",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q31387",
-    "rdfs:label": "Academy of Fine Arts Rome",
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn313298",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn313299",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q338481"
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn313300",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28971",
-          "rdfs:label": "Rome (Italy)",
-          "@type": "City"
-        }
-      },
-      {
-        "@id": "_:bn313301",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q25745",
-          "rdfs:label": "Italy",
-          "@type": "Country"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q31410",
-    "rdfs:label": "Casa Italiana, Columbia University",
-    "@type": [
-      "Organization"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn313302",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19049",
-          "rdfs:label": "organization",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn313303",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28901",
-          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q5047836"
-      }
-    ],
-    "location": [
-      {
         "@id": "_:bn313304",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
+          "@id": "semlab:Q28901",
+          "rdfs:label": "Roma / New York: 1948-1964 (Germano Celant) Pilot",
+          "@type": "SemanticLabProject"
         }
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q31420",
-    "rdfs:label": "Rome-New York Foundation",
+    "@id": "semlab:Q30540",
+    "rdfs:label": "the American Federation of Arts",
     "@type": [
       "Organization"
     ],
@@ -511,19 +491,39 @@
         "@id": "_:bn313307",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q25745",
-          "rdfs:label": "Italy",
-          "@type": "Country"
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
         }
-      },
+      }
+    ],
+    "collaboratedWith": [
       {
         "@id": "_:bn313308",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q28971",
-          "rdfs:label": "Rome (Italy)",
-          "@type": "City"
-        }
+          "@id": "semlab:Q30280",
+          "rdfs:label": "Gaspero Del Corso",
+          "@type": "Person"
+        },
+        "date": [
+          "+1948-00-00T00:00:00Z"
+        ],
+        "location": [
+          {
+            "@id": "semlab:Q28971",
+            "rdfs:label": "Rome (Italy)"
+          }
+        ],
+        "statedIn": [
+          {
+            "@id": "semlab:Q30294",
+            "rdfs:label": "1948 (Roma-New York Chapter)"
+          }
+        ],
+        "pageNumber": [
+          "48"
+        ]
       }
     ]
   }
