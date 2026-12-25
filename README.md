@@ -3,7 +3,7 @@
 
 # Semantic Lab Data Export
 ---
-Generated: 2026-12-24
+Generated: 2026-12-25
 
 - [Linked Jazz Oral History Network](#linked-jazz-oral-history-network)
 - [Linking Lost Jazz Shrines](#linking-lost-jazz-shrines)
@@ -132,7 +132,7 @@ Generated: 2026-12-24
 
 | Entity | Link                       | Count |
 |--------|----------------------------|-------|
-| All    | [eat_knowledge_graph_project__all.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__all.jsonld) | 16330  |
+| All    | [eat_knowledge_graph_project__all.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__all.jsonld) | 16328  |
 | Person    | [eat_knowledge_graph_project__person.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__person.jsonld) | 4411  |
 | Institution    | [eat_knowledge_graph_project__institution.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__institution.jsonld) | 466  |
 | Music Group    | [eat_knowledge_graph_project__music_group.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__music_group.jsonld) | 67  |
@@ -199,7 +199,7 @@ Generated: 2026-12-24
 | Park    | [eat_knowledge_graph_project__park.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__park.jsonld) | 13  |
 | Genre    | [eat_knowledge_graph_project__genre.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__genre.jsonld) | 2  |
 | Nonprofit Organization    | [eat_knowledge_graph_project__nonprofit_organization.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__nonprofit_organization.jsonld) | 15  |
-| Material    | [eat_knowledge_graph_project__material.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__material.jsonld) | 39  |
+| Material    | [eat_knowledge_graph_project__material.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__material.jsonld) | 37  |
 | Civic Center    | [eat_knowledge_graph_project__civic_center.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__civic_center.jsonld) | 1  |
 | Dance Group    | [eat_knowledge_graph_project__dance_group.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__dance_group.jsonld) | 23  |
 | Sports Stadium    | [eat_knowledge_graph_project__sports_stadium.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__sports_stadium.jsonld) | 3  |
@@ -267,11 +267,11 @@ Generated: 2026-12-24
 | Dissertation    | [eat_knowledge_graph_project__dissertation.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__dissertation.jsonld) | 5  |
 | Language    | [eat_knowledge_graph_project__language.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__language.jsonld) | 2  |
 | Sensor    | [eat_knowledge_graph_project__sensor.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__sensor.jsonld) | 5  |
-| Device    | [eat_knowledge_graph_project__device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__device.jsonld) | 32  |
-| Theatrical Prop    | [eat_knowledge_graph_project__theatrical_prop.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__theatrical_prop.jsonld) | 18  |
-| Theatrical Scenery Component    | [eat_knowledge_graph_project__theatrical_scenery_component.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__theatrical_scenery_component.jsonld) | 15  |
+| Device    | [eat_knowledge_graph_project__device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__device.jsonld) | 33  |
+| Theatrical Prop    | [eat_knowledge_graph_project__theatrical_prop.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__theatrical_prop.jsonld) | 19  |
+| Theatrical Scenery Component    | [eat_knowledge_graph_project__theatrical_scenery_component.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__theatrical_scenery_component.jsonld) | 14  |
 | Communication Device    | [eat_knowledge_graph_project__communication_device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__communication_device.jsonld) | 15  |
-| Signal Processing Component    | [eat_knowledge_graph_project__signal_processing_component.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__signal_processing_component.jsonld) | 25  |
+| Signal Processing Component    | [eat_knowledge_graph_project__signal_processing_component.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__signal_processing_component.jsonld) | 24  |
 | Uniquely Engineered Device    | [eat_knowledge_graph_project__uniquely_engineered_device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__uniquely_engineered_device.jsonld) | 32  |
 | Audio Device    | [eat_knowledge_graph_project__audio_device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__audio_device.jsonld) | 10  |
 | Visual Projection Or Display Device    | [eat_knowledge_graph_project__visual_projection_or_display_device.jsonld](https://github.com/SemanticLab/data-export/blob/main/data/eat_knowledge_graph_project__visual_projection_or_display_device.jsonld) | 16  |

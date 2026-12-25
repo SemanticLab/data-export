@@ -10,7 +10,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224037",
+        "@id": "_:bn224036",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29607",
@@ -19,7 +19,7 @@
         }
       },
       {
-        "@id": "_:bn224038",
+        "@id": "_:bn224037",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q23736",
@@ -35,7 +35,7 @@
         ]
       },
       {
-        "@id": "_:bn224039",
+        "@id": "_:bn224038",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -46,7 +46,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224040",
+        "@id": "_:bn224039",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -57,7 +57,7 @@
     ],
     "contributor": [
       {
-        "@id": "_:bn224041",
+        "@id": "_:bn224040",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19273",
@@ -78,7 +78,7 @@
         ]
       },
       {
-        "@id": "_:bn224042",
+        "@id": "_:bn224041",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24435",
@@ -102,7 +102,7 @@
     ],
     "uses": [
       {
-        "@id": "_:bn224043",
+        "@id": "_:bn224042",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24489",
@@ -118,7 +118,7 @@
         ]
       },
       {
-        "@id": "_:bn224044",
+        "@id": "_:bn224043",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24488",
@@ -142,7 +142,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn224045",
+        "@id": "_:bn224044",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19205",
@@ -197,7 +197,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224046",
+        "@id": "_:bn224045",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -208,7 +208,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224047",
+        "@id": "_:bn224046",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -224,7 +224,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224048",
+        "@id": "_:bn224047",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24408",
@@ -242,7 +242,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn224049",
+        "@id": "_:bn224048",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24412",
@@ -251,7 +251,7 @@
         }
       },
       {
-        "@id": "_:bn224050",
+        "@id": "_:bn224049",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29511",
@@ -278,7 +278,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224051",
+        "@id": "_:bn224050",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -289,7 +289,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224052",
+        "@id": "_:bn224051",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -305,7 +305,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224053",
+        "@id": "_:bn224052",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24408",
@@ -329,176 +329,35 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q24670",
-    "rdfs:label": "slate",
+    "@id": "semlab:Q24676",
+    "rdfs:label": "pole",
     "@type": [
-      "Material",
+      "TheatricalProp",
       "TheatricalSceneryComponent"
     ],
     "instanceOf": [
+      {
+        "@id": "_:bn224053",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29600",
+          "rdfs:label": "theatrical prop",
+          "@type": "Class"
+        }
+      },
       {
         "@id": "_:bn224054",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q23229",
-          "rdfs:label": "material",
+          "@id": "semlab:Q29601",
+          "rdfs:label": "theatrical scenery component",
           "@type": "Class"
         }
-      },
+      }
+    ],
+    "partOfProject": [
       {
         "@id": "_:bn224055",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29601",
-          "rdfs:label": "theatrical scenery component",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn224056",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q207079"
-      }
-    ],
-    "usedIn": [
-      {
-        "@id": "_:bn224057",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24408",
-          "rdfs:label": "Pepsi Pavilion",
-          "@type": "ArtExhibition"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q24741",
-            "rdfs:label": "Block 16 of The Story of E.A.T.  (pp. 31-63)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q24714/16.txt"
-          }
-        ]
-      }
-    ],
-    "thumbnail": [
-      {
-        "@value": "https://semlab.s3.amazonaws.com/images/Q24670.jpg"
-      }
-    ],
-    "skos:exactMatch": [
-      {
-        "@value": "https://cameo.mfa.org/wiki/Slate"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q24671",
-    "rdfs:label": "tile",
-    "@type": [
-      "Material",
-      "TheatricalSceneryComponent"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn224058",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23229",
-          "rdfs:label": "material",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn224059",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29601",
-          "rdfs:label": "theatrical scenery component",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn224060",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q468402"
-      }
-    ],
-    "usedIn": [
-      {
-        "@id": "_:bn224061",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24408",
-          "rdfs:label": "Pepsi Pavilion",
-          "@type": "ArtExhibition"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q24741",
-            "rdfs:label": "Block 16 of The Story of E.A.T.  (pp. 31-63)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q24714/16.txt"
-          }
-        ]
-      }
-    ],
-    "thumbnail": [
-      {
-        "@value": "https://semlab.s3.amazonaws.com/images/Q24671.jpg"
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q24676",
-    "rdfs:label": "pole",
-    "@type": [
-      "Material",
-      "TheatricalSceneryComponent"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn224062",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q23229",
-          "rdfs:label": "material",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn224063",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q29601",
-          "rdfs:label": "theatrical scenery component",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn224064",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -514,7 +373,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224065",
+        "@id": "_:bn224056",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24411",
@@ -538,11 +397,96 @@
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q29384",
+    "rdfs:label": "floor cover",
+    "@type": [
+      "TheatricalSceneryComponent"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn224057",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29601",
+          "rdfs:label": "theatrical scenery component",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn224058",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "usedIn": [
+      {
+        "@id": "_:bn224059",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q21364",
+          "rdfs:label": "Open Score (9 Evenings performance on October 14, 1966)",
+          "@type": "Performance"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q23615",
+            "rdfs:label": "Block 1 of A66 Open Score notes",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q22716/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn224060",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q29199",
+          "rdfs:label": "Open Score (9 Evenings performance on October 23, 1966)",
+          "@type": "Performance"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q23615",
+            "rdfs:label": "Block 1 of A66 Open Score notes",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q22716/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn224061",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19495",
+          "rdfs:label": "Open Score",
+          "@type": "PerformanceArtwork(Concept)"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q23615",
+            "rdfs:label": "Block 1 of A66 Open Score notes",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q22716/1.txt"
+          }
+        ]
+      }
+    ],
+    "thumbnail": [
+      {
+        "@value": "https://semlab.s3.amazonaws.com/images/Q29384.jpg"
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
     "@id": "semlab:Q29459",
     "rdfs:label": "slat",
     "usedIn": [
       {
-        "@id": "_:bn224066",
+        "@id": "_:bn224062",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24236",
@@ -558,12 +502,28 @@
         ]
       },
       {
-        "@id": "_:bn224067",
+        "@id": "_:bn224063",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29214",
           "rdfs:label": "Carriage Discreteness (9 Evenings performance on October 21, 1966)",
           "@type": "Performance"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q24658",
+            "rdfs:label": "Block 24 of The Story of E.A.T. (pp.1-30)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q24021/24.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn224064",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24220",
+          "rdfs:label": "Carriage Discreteness",
+          "@type": "PerformanceArtwork(Concept)"
         },
         "referenceBlock": [
           {
@@ -579,7 +539,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224068",
+        "@id": "_:bn224065",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -590,7 +550,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224069",
+        "@id": "_:bn224066",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -614,7 +574,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224070",
+        "@id": "_:bn224067",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -625,7 +585,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224071",
+        "@id": "_:bn224068",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -649,7 +609,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224072",
+        "@id": "_:bn224069",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -660,7 +620,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224073",
+        "@id": "_:bn224070",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -685,7 +645,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224074",
+        "@id": "_:bn224071",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -694,7 +654,7 @@
         }
       },
       {
-        "@id": "_:bn224075",
+        "@id": "_:bn224072",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24230",
@@ -705,7 +665,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224076",
+        "@id": "_:bn224073",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -721,7 +681,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224077",
+        "@id": "_:bn224074",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24220",
@@ -747,7 +707,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224078",
+        "@id": "_:bn224075",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -758,7 +718,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224079",
+        "@id": "_:bn224076",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -779,7 +739,7 @@
     "rdfs:label": "white screen",
     "partOfProject": [
       {
-        "@id": "_:bn224080",
+        "@id": "_:bn224077",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -790,7 +750,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224081",
+        "@id": "_:bn224078",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24240",
@@ -806,7 +766,7 @@
         ]
       },
       {
-        "@id": "_:bn224082",
+        "@id": "_:bn224079",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29209",
@@ -828,7 +788,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224083",
+        "@id": "_:bn224080",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29607",
@@ -837,7 +797,7 @@
         }
       },
       {
-        "@id": "_:bn224084",
+        "@id": "_:bn224081",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -858,7 +818,7 @@
     "rdfs:label": "wooden boxes/platform",
     "partOfProject": [
       {
-        "@id": "_:bn224085",
+        "@id": "_:bn224082",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -869,7 +829,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224086",
+        "@id": "_:bn224083",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24239",
@@ -885,7 +845,7 @@
         ]
       },
       {
-        "@id": "_:bn224087",
+        "@id": "_:bn224084",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29213",
@@ -907,7 +867,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224088",
+        "@id": "_:bn224085",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -916,7 +876,7 @@
         }
       },
       {
-        "@id": "_:bn224089",
+        "@id": "_:bn224086",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24230",
@@ -937,7 +897,7 @@
     "rdfs:label": "floating platform",
     "partOfProject": [
       {
-        "@id": "_:bn224090",
+        "@id": "_:bn224087",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -948,7 +908,7 @@
     ],
     "usedIn": [
       {
-        "@id": "_:bn224091",
+        "@id": "_:bn224088",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24238",
@@ -964,7 +924,7 @@
         ]
       },
       {
-        "@id": "_:bn224092",
+        "@id": "_:bn224089",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29210",
@@ -980,7 +940,7 @@
         ]
       },
       {
-        "@id": "_:bn224093",
+        "@id": "_:bn224090",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24632",
@@ -996,7 +956,7 @@
         ]
       },
       {
-        "@id": "_:bn224094",
+        "@id": "_:bn224091",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29207",
@@ -1018,7 +978,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224095",
+        "@id": "_:bn224092",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -1027,7 +987,7 @@
         }
       },
       {
-        "@id": "_:bn224096",
+        "@id": "_:bn224093",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29605",
@@ -1043,7 +1003,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn224097",
+        "@id": "_:bn224094",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19508",
@@ -1061,7 +1021,7 @@
     ],
     "contributor": [
       {
-        "@id": "_:bn224098",
+        "@id": "_:bn224095",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19673",
@@ -1083,7 +1043,7 @@
         ]
       },
       {
-        "@id": "_:bn224099",
+        "@id": "_:bn224096",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19392",
@@ -1115,7 +1075,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn224100",
+        "@id": "_:bn224097",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q29601",
@@ -1126,7 +1086,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn224101",
+        "@id": "_:bn224098",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -1137,7 +1097,7 @@
     ],
     "creator": [
       {
-        "@id": "_:bn224102",
+        "@id": "_:bn224099",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19556",
@@ -1155,7 +1115,7 @@
     ],
     "shownAt": [
       {
-        "@id": "_:bn224103",
+        "@id": "_:bn224100",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q38509",

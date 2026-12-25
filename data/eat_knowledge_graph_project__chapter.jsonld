@@ -8,6 +8,111 @@
     ],
     "instanceOf": [
       {
+        "@id": "_:bn225072",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q30676",
+          "rdfs:label": "chapter",
+          "@type": "Class"
+        }
+      }
+    ],
+    "partOfProject": [
+      {
+        "@id": "_:bn225073",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19104",
+          "rdfs:label": "E.A.T. Knowledge Graph Project",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "partOf": [
+      {
+        "@id": "_:bn225074",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q47156",
+          "rdfs:label": "9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+          "@type": "SecondarySource"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q47159",
+            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
+          }
+        ]
+      }
+    ],
+    "author": [
+      {
+        "@id": "_:bn225075",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q46990",
+          "rdfs:label": "Clarisse Bardiot",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q47159",
+            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
+          },
+          {
+            "@id": "semlab:Q47204",
+            "rdfs:label": "Block 46 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/46.txt"
+          }
+        ]
+      }
+    ],
+    "mainSubject": [
+      {
+        "@id": "_:bn225076",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19118",
+          "rdfs:label": "9 Evenings: Theatre and Engineering",
+          "@type": "Event"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q47159",
+            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
+          }
+        ]
+      },
+      {
+        "@id": "_:bn225077",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q47061",
+          "rdfs:label": "9 Evenings engineer drawings",
+          "@type": "Drawing"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q47204",
+            "rdfs:label": "Block 46 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/46.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q47014",
+    "rdfs:label": "9 evenings: an experimental proposition (allowing for discontinuities)",
+    "@type": [
+      "Chapter"
+    ],
+    "instanceOf": [
+      {
         "@id": "_:bn225078",
         "@type": "RelEvent",
         "agentObj": {
@@ -51,111 +156,6 @@
         "@id": "_:bn225081",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q46990",
-          "rdfs:label": "Clarisse Bardiot",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q47159",
-            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
-          },
-          {
-            "@id": "semlab:Q47204",
-            "rdfs:label": "Block 46 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/46.txt"
-          }
-        ]
-      }
-    ],
-    "mainSubject": [
-      {
-        "@id": "_:bn225082",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19118",
-          "rdfs:label": "9 Evenings: Theatre and Engineering",
-          "@type": "Event"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q47159",
-            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
-          }
-        ]
-      },
-      {
-        "@id": "_:bn225083",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q47061",
-          "rdfs:label": "9 Evenings engineer drawings",
-          "@type": "Drawing"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q47204",
-            "rdfs:label": "Block 46 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/46.txt"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q47014",
-    "rdfs:label": "9 evenings: an experimental proposition (allowing for discontinuities)",
-    "@type": [
-      "Chapter"
-    ],
-    "instanceOf": [
-      {
-        "@id": "_:bn225084",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q30676",
-          "rdfs:label": "chapter",
-          "@type": "Class"
-        }
-      }
-    ],
-    "partOfProject": [
-      {
-        "@id": "_:bn225085",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19104",
-          "rdfs:label": "E.A.T. Knowledge Graph Project",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "partOf": [
-      {
-        "@id": "_:bn225086",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q47156",
-          "rdfs:label": "9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-          "@type": "SecondarySource"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q47159",
-            "rdfs:label": "Block 1 of 9 Evenings Reconsidered: Art, Theatre, and Engineering, 1966 (catalogue)",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q47156/1.txt"
-          }
-        ]
-      }
-    ],
-    "author": [
-      {
-        "@id": "_:bn225087",
-        "@type": "RelEvent",
-        "agentObj": {
           "@id": "semlab:Q46989",
           "rdfs:label": "Catherine Morris",
           "@type": "Person"
@@ -171,7 +171,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn225088",
+        "@id": "_:bn225082",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19118",
@@ -197,7 +197,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225089",
+        "@id": "_:bn225083",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -208,7 +208,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225090",
+        "@id": "_:bn225084",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -219,7 +219,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225091",
+        "@id": "_:bn225085",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47156",
@@ -237,7 +237,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225092",
+        "@id": "_:bn225086",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q28976",
@@ -255,7 +255,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn225093",
+        "@id": "_:bn225087",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19118",
@@ -281,7 +281,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225094",
+        "@id": "_:bn225088",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -292,7 +292,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225095",
+        "@id": "_:bn225089",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -303,7 +303,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225096",
+        "@id": "_:bn225090",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q46994",
@@ -321,7 +321,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225097",
+        "@id": "_:bn225091",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47828",
@@ -339,7 +339,7 @@
     ],
     "mainSubject": [
       {
-        "@id": "_:bn225098",
+        "@id": "_:bn225092",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19118",
@@ -365,7 +365,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225099",
+        "@id": "_:bn225093",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -376,7 +376,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225100",
+        "@id": "_:bn225094",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -387,7 +387,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225101",
+        "@id": "_:bn225095",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47843",
@@ -417,7 +417,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225102",
+        "@id": "_:bn225096",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q49054",
@@ -443,7 +443,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225103",
+        "@id": "_:bn225097",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -454,7 +454,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225104",
+        "@id": "_:bn225098",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -465,7 +465,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225105",
+        "@id": "_:bn225099",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q37870",
@@ -483,7 +483,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225106",
+        "@id": "_:bn225100",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47828",
@@ -509,7 +509,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225107",
+        "@id": "_:bn225101",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -520,7 +520,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225108",
+        "@id": "_:bn225102",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -531,7 +531,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225109",
+        "@id": "_:bn225103",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q48366",
@@ -549,7 +549,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225110",
+        "@id": "_:bn225104",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47826",
@@ -575,7 +575,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn225111",
+        "@id": "_:bn225105",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q30676",
@@ -586,7 +586,7 @@
     ],
     "partOfProject": [
       {
-        "@id": "_:bn225112",
+        "@id": "_:bn225106",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19104",
@@ -597,7 +597,7 @@
     ],
     "author": [
       {
-        "@id": "_:bn225113",
+        "@id": "_:bn225107",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q48364",
@@ -615,7 +615,7 @@
     ],
     "partOf": [
       {
-        "@id": "_:bn225114",
+        "@id": "_:bn225108",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q47826",
