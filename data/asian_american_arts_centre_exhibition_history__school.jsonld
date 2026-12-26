@@ -5,7 +5,7 @@
     "rdfs:label": "Cleveland Institute of Art",
     "partOfProject": [
       {
-        "@id": "_:bn283618",
+        "@id": "_:bn283624",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q24831",
@@ -26,80 +26,6 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn283619",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q1804",
-          "rdfs:label": "institution",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn283620",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q20618",
-          "rdfs:label": "school",
-          "@type": "Class"
-        }
-      },
-      {
-        "@id": "_:bn283621",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q19072",
-          "rdfs:label": "venue",
-          "@type": "Class"
-        }
-      }
-    ],
-    "location": [
-      {
-        "@id": "_:bn283622",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q21524",
-          "rdfs:label": "Cleveland (Ohio)",
-          "@type": "City"
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25509",
-    "rdfs:label": "New York University",
-    "partOfProject": [
-      {
-        "@id": "_:bn283623",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q24831",
-          "rdfs:label": "Asian American Arts Centre Exhibition History",
-          "@type": "SemanticLabProject"
-        }
-      },
-      {
-        "@id": "_:bn283624",
-        "@type": "RelEvent",
-        "agentObj": {
-          "@id": "semlab:Q28603",
-          "rdfs:label": "E.A.T. Technical Services Program Edge-Notched Cards",
-          "@type": "SemanticLabProject"
-        }
-      }
-    ],
-    "wikidataQid": [
-      {
-        "@value": "Q49210"
-      }
-    ],
-    "@type": [
-      "Institution",
-      "School"
-    ],
-    "instanceOf": [
-      {
         "@id": "_:bn283625",
         "@type": "RelEvent",
         "agentObj": {
@@ -116,49 +42,33 @@
           "rdfs:label": "school",
           "@type": "Class"
         }
-      }
-    ],
-    "location": [
+      },
       {
         "@id": "_:bn283627",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q19486",
-          "rdfs:label": "New York (N.Y.)",
-          "@type": "City"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q27088",
-            "rdfs:label": "Block 0 of B14 Paul Bucharest Edge-Notched Card",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q26718/0.txt"
-          }
-        ]
+          "@id": "semlab:Q19072",
+          "rdfs:label": "venue",
+          "@type": "Class"
+        }
       }
     ],
-    "employee": [
+    "location": [
       {
         "@id": "_:bn283628",
         "@type": "RelEvent",
         "agentObj": {
-          "@id": "semlab:Q26553",
-          "rdfs:label": "Paul Bucharest",
-          "@type": "Person"
-        },
-        "referenceBlock": [
-          {
-            "@id": "semlab:Q27088",
-            "rdfs:label": "Block 0 of B14 Paul Bucharest Edge-Notched Card",
-            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q26718/0.txt"
-          }
-        ]
+          "@id": "semlab:Q21524",
+          "rdfs:label": "Cleveland (Ohio)",
+          "@type": "City"
+        }
       }
     ]
   },
   {
     "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
-    "@id": "semlab:Q25517",
-    "rdfs:label": "Teachers College",
+    "@id": "semlab:Q25509",
+    "rdfs:label": "New York University",
     "partOfProject": [
       {
         "@id": "_:bn283629",
@@ -181,6 +91,96 @@
     ],
     "wikidataQid": [
       {
+        "@value": "Q49210"
+      }
+    ],
+    "@type": [
+      "Institution",
+      "School"
+    ],
+    "instanceOf": [
+      {
+        "@id": "_:bn283631",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q1804",
+          "rdfs:label": "institution",
+          "@type": "Class"
+        }
+      },
+      {
+        "@id": "_:bn283632",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q20618",
+          "rdfs:label": "school",
+          "@type": "Class"
+        }
+      }
+    ],
+    "location": [
+      {
+        "@id": "_:bn283633",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q19486",
+          "rdfs:label": "New York (N.Y.)",
+          "@type": "City"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q27088",
+            "rdfs:label": "Block 0 of B14 Paul Bucharest Edge-Notched Card",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q26718/0.txt"
+          }
+        ]
+      }
+    ],
+    "employee": [
+      {
+        "@id": "_:bn283634",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q26553",
+          "rdfs:label": "Paul Bucharest",
+          "@type": "Person"
+        },
+        "referenceBlock": [
+          {
+            "@id": "semlab:Q27088",
+            "rdfs:label": "Block 0 of B14 Paul Bucharest Edge-Notched Card",
+            "blockTextURL": "https://semlab.s3.amazonaws.com/texts/Q26718/0.txt"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "https://raw.githubusercontent.com/SemanticLab/data-export/main/context/context.jsonld",
+    "@id": "semlab:Q25517",
+    "rdfs:label": "Teachers College",
+    "partOfProject": [
+      {
+        "@id": "_:bn283635",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q24831",
+          "rdfs:label": "Asian American Arts Centre Exhibition History",
+          "@type": "SemanticLabProject"
+        }
+      },
+      {
+        "@id": "_:bn283636",
+        "@type": "RelEvent",
+        "agentObj": {
+          "@id": "semlab:Q28603",
+          "rdfs:label": "E.A.T. Technical Services Program Edge-Notched Cards",
+          "@type": "SemanticLabProject"
+        }
+      }
+    ],
+    "wikidataQid": [
+      {
         "@value": "Q7691246"
       }
     ],
@@ -190,7 +190,7 @@
     ],
     "instanceOf": [
       {
-        "@id": "_:bn283631",
+        "@id": "_:bn283637",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q20618",
@@ -199,7 +199,7 @@
         }
       },
       {
-        "@id": "_:bn283632",
+        "@id": "_:bn283638",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q1804",
@@ -210,7 +210,7 @@
     ],
     "location": [
       {
-        "@id": "_:bn283633",
+        "@id": "_:bn283639",
         "@type": "RelEvent",
         "agentObj": {
           "@id": "semlab:Q19486",
